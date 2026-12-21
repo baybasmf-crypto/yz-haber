@@ -1,0 +1,18 @@
+{
+  "sources": [
+    { "name": "OpenAI", "url": "https://openai.com/news/rss.xml", "type": "Resmi duyuru", "weight": 3, "max": 10 },
+    { "name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml", "type": "Resmi duyuru", "weight": 3, "max": 10 },
+    { "name": "Google AI", "url": "https://blog.google/technology/ai/rss/", "type": "Resmi duyuru", "weight": 3, "max": 10 },
+    { "name": "Microsoft AI", "url": "https://blogs.microsoft.com/ai/feed/", "type": "Resmi duyuru", "weight": 3, "max": 10 },
+    { "name": "NVIDIA", "url": "https://blogs.nvidia.com/feed/", "type": "Resmi duyuru", "weight": 2, "max": 10 },
+    { "name": "MIT Technology Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "type": "Haber", "weight": 2, "max": 15 },
+    { "name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "type": "Haber", "weight": 2, "max": 15 },
+    { "name": "Ars Technica", "url": "https://arstechnica.com/ai/feed/", "type": "Haber", "weight": 2, "max": 15 },
+    { "name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "type": "Haber", "weight": 2, "max": 15 },
+    { "name": "IEEE Spectrum", "url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss", "type": "Haber", "weight": 2, "max": 10 },
+    { "name": "Webrazzi", "url": "https://webrazzi.com/feed/", "type": "Haber", "weight": 1, "max": 15 },
+    { "name": "arXiv cs.AI", "url": "https://rss.arxiv.org/rss/cs.AI", "type": "Akademik makale", "weight": 1, "max": 10 },
+    { "name": "arXiv cs.LG", "url": "https://rss.arxiv.org/rss/cs.LG", "type": "Akademik makale", "weight": 1, "max": 10 },
+    { "name": "Hacker News", "url": "https://hnrss.org/frontpage?points=150", "type": "Topluluk", "weight": 2, "max": 20 }
+  ]
+}
