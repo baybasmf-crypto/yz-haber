@@ -1,0 +1,75 @@
+{
+ "updated": "2026-12-21T22:12:56.941988+00:00",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Google AI",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "Microsoft AI",
+   "ok": false,
+   "error": "HTTP Error 410: Gone"
+  },
+  {
+   "name": "NVIDIA",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "MIT Technology Review",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "The Verge",
+   "ok": true,
+   "count": 8
+  },
+  {
+   "name": "Ars Technica",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "TechCrunch",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "name": "IEEE Spectrum",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "name": "Webrazzi",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "arXiv cs.AI",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "arXiv cs.LG",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "Hacker News",
+   "ok": true,
+   "count": 13
+  }
+ ]
+}
