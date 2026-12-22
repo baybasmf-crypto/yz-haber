@@ -1,6 +1,448 @@
 {
- "updated": "2026-12-21T22:12:56.941988+00:00",
+ "updated": "2026-12-22T10:59:39.332538+00:00",
  "items": [
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "type": "Resmi duyuru",
+   "score": 3.0,
+   "date": "2026-12-21T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    }
+   ],
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "AI in science: 5 existential questions, answered",
+   "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-22T10:00:00+00:00",
+   "sources": [
+    {
+     "name": "MIT Technology Review",
+     "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+    }
+   ],
+   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Meta Muses can now talk to each other",
+   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-22T10:41:22+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+    }
+   ],
+   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange informatio",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-21T23:05:26+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    }
+   ],
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Ch",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-20T16:10:00+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    }
+   ],
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Yapay zeka Paribu'nun şirket içi yazılım geliştirme süreçlerini nasıl değiştirdi?",
+   "link": "https://webrazzi.com/2026/12/22/yapay-zeka-paribu-nun-sirket-ici-yazilim-gelistirme-sureclerini-nasil-degistirdi/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-22T10:20:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/22/yapay-zeka-paribu-nun-sirket-ici-yazilim-gelistirme-sureclerini-nasil-degistirdi/"
+    }
+   ],
+   "summary": "Webrazzi Sessions serisinin ikinci etkinliği Webrazzi Sessions: Builders bugün gerçekleşti. Sıfırdan Bire: Açık Bir Teknoloji Ekosistemi Nasıl Kurulur? başlıklı oturum Webrazzi Yönetici Editörü Gözde ...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+   "link": "https://arxiv.org/abs/2612.31364",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.31364"
+    }
+   ],
+   "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screenin",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+   "link": "https://arxiv.org/abs/2612.31382",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.31382"
+    }
+   ],
+   "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to int",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+   "link": "https://arxiv.org/abs/2612.31455",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.31455"
+    }
+   ],
+   "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks asse",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+   "link": "https://arxiv.org/abs/2612.31466",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.31466"
+    }
+   ],
+   "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their lo",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Directed open-endedness: a framework for inhabitable stories",
+   "link": "https://arxiv.org/abs/2612.31511",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.31511"
+    }
+   ],
+   "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+   "link": "https://arxiv.org/abs/2612.31537",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.31537"
+    }
+   ],
+   "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behavi",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+   "link": "https://arxiv.org/abs/2612.31555",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.31555"
+    }
+   ],
+   "summary": "arXiv:2612.31555v1 Announce Type: new Abstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroimagin",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+   "link": "https://arxiv.org/abs/2612.31562",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.31562"
+    }
+   ],
+   "summary": "arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their inte",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+   "link": "https://arxiv.org/abs/2612.31608",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.31608"
+    }
+   ],
+   "summary": "arXiv:2612.31608v1 Announce Type: new Abstract: Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing Ontological Mappings (SSSOM) requires expert judgment, ma",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+   "link": "https://arxiv.org/abs/2612.31618",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.31618"
+    }
+   ],
+   "summary": "arXiv:2612.31618v1 Announce Type: new Abstract: DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy. We embed taxonomic labels and DNA barcodes in a shared hyperbolic space in which each taxon's entailme",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+   "link": "https://arxiv.org/abs/2612.31380",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.31380"
+    }
+   ],
+   "summary": "arXiv:2612.31380v1 Announce Type: new Abstract: Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks learn mathematics, training about 12,000 networks, mostly small transformers, on synthetic tasks. (1) At ",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
+   "link": "https://arxiv.org/abs/2612.31430",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.31430"
+    }
+   ],
+   "summary": "arXiv:2612.31430v1 Announce Type: new Abstract: World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and backw",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Optimal Consistency-Robustness Tradeoffs for the Learning-Augmented $k$-Server Problem",
+   "link": "https://arxiv.org/abs/2612.31462",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.31462"
+    }
+   ],
+   "summary": "arXiv:2612.31462v1 Announce Type: new Abstract: We study the consistency-robustness tradeoff for the $k$-server problem on arbitrary metric spaces with one predicted server index per request. Exact consistency requires the algorithm to match the offline optimum whenever the predicted moves form an o",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN)",
+   "link": "https://arxiv.org/abs/2612.31470",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.31470"
+    }
+   ],
+   "summary": "arXiv:2612.31470v1 Announce Type: new Abstract: We analyze the role of a target network in finding an optimal policy in Deep Q-Learning, an important Deep Reinforcement Learning (DeepRL) algorithm. It is generally regarded as a key component of a successful implementation. We mathematically compare ",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Settling the query complexity of diffusion model sampling",
+   "link": "https://arxiv.org/abs/2612.31494",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.31494"
+    }
+   ],
+   "summary": "arXiv:2612.31494v1 Announce Type: new Abstract: A long line of work has established that diffusion models can efficiently sample from arbitrary distributions $\\pi$ with bounded second moment, given approximate access to the scores $\\nabla \\ln \\pi_t$ along a diffusion. Prior works showed that it suff",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields",
+   "link": "https://arxiv.org/abs/2612.31495",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.31495"
+    }
+   ],
+   "summary": "arXiv:2612.31495v1 Announce Type: new Abstract: Generative AI models such as flow-matching generators produce plausible outputs that transform noise into data, but when used to model physical systems they typically do not enforce physical constraints. Physics-constrained generation is particularly v",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
+   "link": "https://arxiv.org/abs/2612.31531",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.31531"
+    }
+   ],
+   "summary": "arXiv:2612.31531v1 Announce Type: new Abstract: Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later in the same trajectory. By mixing experience from different commanded goals, this implicitly samples fr",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "MESCO: Learning to Solve Large-Scale TSP with Self-Supervision via MCTS Ensembles",
+   "link": "https://arxiv.org/abs/2612.31542",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.31542"
+    }
+   ],
+   "summary": "arXiv:2612.31542v1 Announce Type: new Abstract: Many neural methods for solving the Traveling Salesman Problem (TSP) follow the heatmap-guided Monte Carlo Tree Search (MCTS) paradigm, in which a neural network assigns a probability to each edge and MCTS uses those probabilities to guide an improveme",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
+   "link": "https://arxiv.org/abs/2612.31546",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.31546"
+    }
+   ],
+   "summary": "arXiv:2612.31546v1 Announce Type: new Abstract: Searching proteins by functional description raises two questions: which proteins carry the function, and where it resides. Such functions often map to a small recurring domain or motif, yet existing text-protein retrieval models score whole proteins w",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
+  {
+   "title": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
+   "link": "https://arxiv.org/abs/2612.31557",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-22T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.31557"
+    }
+   ],
+   "summary": "arXiv:2612.31557v1 Announce Type: new Abstract: Three research communities fight the same problem with the same tool. Continual-learning methods keep a language model from forgetting earlier tasks by constraining its updates to directions that earlier tasks do not use. Knowledge-preserving fine-tuni",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-22"
+  },
   {
    "title": "GPT-Ada helps physicists make progress on decades-old problems",
    "link": "https://openai.com/index/gpt-ada-physics",

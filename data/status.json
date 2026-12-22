@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T22:12:56.941988+00:00",
+ "updated": "2026-12-22T10:59:39.332538+00:00",
  "sources": [
   {
    "name": "OpenAI",
    "ok": true,
-   "count": 4
+   "count": 1
   },
   {
    "name": "Google DeepMind",
@@ -14,7 +14,7 @@
   {
    "name": "Google AI",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Microsoft AI",
@@ -34,27 +34,27 @@
   {
    "name": "The Verge",
    "ok": true,
-   "count": 8
+   "count": 2
   },
   {
    "name": "Ars Technica",
    "ok": true,
-   "count": 4
+   "count": 0
   },
   {
    "name": "TechCrunch",
    "ok": true,
-   "count": 15
+   "count": 1
   },
   {
    "name": "IEEE Spectrum",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Webrazzi",
    "ok": true,
-   "count": 10
+   "count": 1
   },
   {
    "name": "arXiv cs.AI",
@@ -68,8 +68,8 @@
   },
   {
    "name": "Hacker News",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "<urlopen error timed out>"
   }
  ]
 }
