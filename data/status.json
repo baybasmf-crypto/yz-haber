@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-24T11:10:50.164377+00:00",
+ "updated": "2026-12-25T11:20:03.955473+00:00",
  "sources": [
   {
    "name": "OpenAI",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "name": "Google DeepMind",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "name": "Google AI",
@@ -29,32 +29,32 @@
   {
    "name": "MIT Technology Review",
    "ok": true,
-   "count": 3
+   "count": 0
   },
   {
    "name": "The Verge",
    "ok": true,
-   "count": 7
+   "count": 2
   },
   {
    "name": "Ars Technica",
    "ok": true,
-   "count": 3
+   "count": 0
   },
   {
    "name": "TechCrunch",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "name": "IEEE Spectrum",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Webrazzi",
    "ok": true,
-   "count": 9
+   "count": 7
   },
   {
    "name": "arXiv cs.AI",
@@ -69,7 +69,7 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "count": 13
+   "count": 17
   }
  ]
 }

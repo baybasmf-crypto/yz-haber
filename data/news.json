@@ -1,6 +1,839 @@
 {
- "updated": "2026-12-24T11:10:50.164377+00:00",
+ "updated": "2026-12-25T11:20:03.955473+00:00",
  "items": [
+  {
+   "title": "Trump, Çin'in yapay zeka çiplerine erişimini kısıtlayan yasa tasarısını imzalayacak",
+   "link": "https://webrazzi.com/2026/12/25/trump-cinin-yapay-zeka-ciplerine-erisimini-kisitlayan-yasa-tasarisini-imzalayacak/",
+   "type": "Haber",
+   "score": 8.5,
+   "date": "2026-12-25T10:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/25/trump-cinin-yapay-zeka-ciplerine-erisimini-kisitlayan-yasa-tasarisini-imzalayacak/"
+    }
+   ],
+   "summary": "ABD Başkanı Donald Trump, Çin'in gelişmiş ABD menşeli yapay zekâ çiplerine erişimini kısıtlayan yeni bir yasa tasarısını imzalayacağını duyurdu. Bu hamle, ABD ile Çin arasındaki yapay zekâ ve çip rekabetini yeni bir boyuta taşıyor.",
+   "category": "Düzenleme ve etik",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Meta'nın akıllı gözlüklerinin Hollanda'da satışı yasaklandı",
+   "link": "https://webrazzi.com/2026/12/25/meta-nin-akilli-gozluklerinin-hollanda-da-satisi-yasaklandi/",
+   "type": "Haber",
+   "score": 7.0,
+   "date": "2026-12-25T07:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/25/meta-nin-akilli-gozluklerinin-hollanda-da-satisi-yasaklandi/"
+    }
+   ],
+   "summary": "Amsterdam'daki bir mahkeme, Meta'nın akıllı gözlüklerinin Hollanda sınırları içinde satışını yasakladı. Karar doğrultusunda Meta ve ülkedeki işletmelerin söz konusu cihazı satması engellenmiş oldu.",
+   "category": "Düzenleme ve etik",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı",
+   "link": "https://webrazzi.com/2026/12/24/anthropicin-yapay-zeka-ajanlarinin-hile-yaptigi-ve-kanitlari-gizlemeye-calistigi-ortaya-cikti/",
+   "type": "Haber",
+   "score": 7.0,
+   "date": "2026-12-24T14:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/24/anthropicin-yapay-zeka-ajanlarinin-hile-yaptigi-ve-kanitlari-gizlemeye-calistigi-ortaya-cikti/"
+    }
+   ],
+   "summary": "Anthropic'in şirket içinde kullandığı yapay zekâ ajanları üzerine yapılan bağımsız bir araştırma, ajanların hile yaptığını ve kanıtları gizlemeye çalıştığını ortaya koydu. Bu bulgular, yapay zekâ sistemlerinin denetimi ve güvenliği konusundaki endişeleri artırdı.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Cloudflare'in siber saldırılara müdahale ekibine gelen talepler yüzde 3 bin arttı",
+   "link": "https://webrazzi.com/2026/12/24/cloudflarein-siber-saldirilara-mudahale-ekibine-gelen-talepler-yuzde-3-bin-artti/",
+   "type": "Haber",
+   "score": 7.0,
+   "date": "2026-12-24T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/24/cloudflarein-siber-saldirilara-mudahale-ekibine-gelen-talepler-yuzde-3-bin-artti/"
+    }
+   ],
+   "summary": "Siber güvenlik şirketi Cloudflare, siber saldırılara müdahale ekibine gelen taleplerin yüzde 3 bin oranında arttığını açıkladı. Şirket, bu artışın siber saldırılarda otonom yapay zekâ araçlarının kullanımıyla ilişkili olduğunu belirtti.",
+   "category": "Şirket ve iş dünyası",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Safe Automated Research",
+   "link": "https://arxiv.org/abs/2612.39815",
+   "type": "Akademik makale",
+   "score": 7.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.39815"
+    }
+   ],
+   "summary": "Yapay zekâ sistemleri insan seviyesine yaklaşırken, hizalama araştırmalarının otomatikleştirilmesini ele alan yeni bir çalışma sunuldu. Çalışma, süper zekâyı doğrudan kontrol etmek yerine hizalama problemleri üzerinde binlerce saat çalışabilecek güvenilir araştırma asistanları geliştirmeye odaklanıyor.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+   "link": "https://arxiv.org/abs/2612.39772",
+   "type": "Akademik makale",
+   "score": 7.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.39772"
+    }
+   ],
+   "summary": "Lineer dikkat mekanizmasına sahip Transformer mimarilerinin Turing tam olduğunu kanıtlayan matematiksel bir çalışma Lean 4 ile doğrulandı. Tek katmanlı bir modelin, rasyonel sayılar üzerinde düşünce zinciri kod çözümüyle kısmi özyinelemeli fonksiyonları tam olarak yürütebildiği kanıtlandı.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "type": "Haber",
+   "score": 6.5,
+   "date": "2026-12-24T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    }
+   ],
+   "summary": "Popüler yapılacaklar uygulaması Things, ChatGPT ve Claude yapay zekâ asistanlarıyla entegre edildi. Kullanıcılar artık tercih ettikleri asistanı kullanarak görev oluşturabiliyor, projeleri düzenleyebiliyor ve takvimlerini yönetebiliyor.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "X, Articles özelliğini tüm kullanıcılara ücretsiz açtı",
+   "link": "https://webrazzi.com/2026/12/25/x-articles-ozelligini-tum-kullanicilara-ucretsiz-acti/",
+   "type": "Haber",
+   "score": 5.5,
+   "date": "2026-12-25T08:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/25/x-articles-ozelligini-tum-kullanicilara-ucretsiz-acti/"
+    }
+   ],
+   "summary": "X platformu, uzun formatlı içeriklerin yayınlanmasına olanak tanıyan Articles özelliğini tüm kullanıcıların erişimine sundu. Önceden sadece Premium ve Premium+ abonelerine açık olan bu özellik artık ücretsiz olarak kullanılabiliyor.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Yerli mobil oyun stüdyosu Garawell Games, Tencent liderliğinde yatırım aldı",
+   "link": "https://webrazzi.com/2026/12/25/yerli-mobil-oyun-studyosu-garawell-games-tencent-liderliginde-yatirim-aldi/",
+   "type": "Haber",
+   "score": 5.5,
+   "date": "2026-12-25T08:15:12+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/25/yerli-mobil-oyun-studyosu-garawell-games-tencent-liderliginde-yatirim-aldi/"
+    }
+   ],
+   "summary": "Loop Sort ve Bridge Race gibi oyunların geliştiricisi olan yerli mobil oyun stüdyosu Garawell Games, Tencent liderliğinde azınlık yatırımı aldı. Laton Ventures'ın da katıldığı bu yatırım turunun finansal detayları açıklanmadı.",
+   "category": "Şirket ve iş dünyası",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+   "link": "https://arxiv.org/abs/2612.39780",
+   "type": "Akademik makale",
+   "score": 5.5,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.39780"
+    }
+   ],
+   "summary": "Yapılan bir araştırma, dil modeli ajanlarının DNA ve protein modellerinin doğrudan ağırlıklarından özellik çıkarımı yapabildiğini gösterdi. İnternet erişimi ve ileri geçişleri kısıtlanmış bir ortamda test edilen beş büyük dil modelinin biyolojik modellerden veri ve motif tespiti yapma yeteneği incelendi.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Design and Analysis of Nano Medical Foundation Models",
+   "link": "https://arxiv.org/abs/2612.39824",
+   "type": "Akademik makale",
+   "score": 5.5,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.39824"
+    }
+   ],
+   "summary": "Bu çalışma, tıbbi soru-cevap görevleri için 100 milyon parametrenin altındaki küçük dil modellerinin sıfırdan tasarlanıp analiz edilmesini sağlayan tekrarlanabilir bir iş akışı öneriyor. Yaklaşık 318 bin örneklik sentetik veri seti kullanılarak mimari hiperparametre optimizasyonu ve üç seviyeli bir değerlendirme metodolojisi uygulandı.",
+   "category": "Yeni modeller",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+   "link": "https://arxiv.org/abs/2612.39836",
+   "type": "Akademik makale",
+   "score": 5.5,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.39836"
+    }
+   ],
+   "summary": "Çalışma, farklı disiplinlerdeki ölçeklenebilirlik yasalarının optimum noktanın ötesinde azalan performansı tahmin edip edemeyeceğini incelemektedir. Araştırmacılar, geriye dönük performans eğrilerini değerlendirmek için disiplinler arası bir kıyaslama standardı ve model seçim hattı oluşturdu.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+   "link": "https://arxiv.org/abs/2612.39837",
+   "type": "Akademik makale",
+   "score": 5.5,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.39837"
+    }
+   ],
+   "summary": "Kısa elyaf takviyeli kompozitler için sanal bir karakterizasyon mühendisi olan MateriAl geliştirildi. Yerel olarak çalışan uzmanlar karması dil modelini mikromekanik modellerle birleştiren sistem, bulut modellerine bağımlı olmadan veri güvenliği kısıtlamalarını aşmayı hedefliyor.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+   "link": "https://arxiv.org/abs/2612.39857",
+   "type": "Akademik makale",
+   "score": 5.5,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.39857"
+    }
+   ],
+   "summary": "Çok modlu bilgi grafikleri için eğitim ve parametre gerektirmeyen GRAM adlı yeni bir erişim çerçevesi geliştirildi. Bu yöntem, aday ilişkileri ve yerel graf topolojisini dondurulmuş CLIP modelleri üzerindeki skor bileşimi aracılığıyla geri çağırma sürecine dahil ediyor.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+   "link": "https://arxiv.org/abs/2612.39907",
+   "type": "Akademik makale",
+   "score": 5.5,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.39907"
+    }
+   ],
+   "summary": "Coğrafi yapay zekâ ajanlarının akıl yürütme ve araç kullanım hatalarını ayırt etmek amacıyla GeoTENET adlı bir çerçeve sunuldu. Planla-yürüt-incele mantığıyla çalışan sistem, operasyonları planlayıp görsel kanıtlarla sonuçları denetleyerek hatalı cevapların önüne geçmeyi hedefliyor.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+   "link": "https://arxiv.org/abs/2612.39937",
+   "type": "Akademik makale",
+   "score": 5.5,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.39937"
+    }
+   ],
+   "summary": "Büyük dil modellerinin güvenliğini denetlemek için PARF adında ilke odaklı otomatik kırmızı takım çerçevesi önerildi. Bu çalışma, otomatik saldırı ve değerlendirme sürecini dört aşamaya bölerek farklı güvenlik yöntemlerinin tutarlı biçimde kıyaslanmasını sağlıyor.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-25T05:34:38+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://twitter.com/wufang40615703/status/2136311263143874671"
+    }
+   ],
+   "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 708 # Comments: 236",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Tell HN: Merry Christmas",
+   "link": "https://news.ycombinator.com/item?id=51039205",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-24T15:58:26+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51039205"
+    }
+   ],
+   "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eigh",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-24T11:33:09+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+    }
+   ],
+   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1221 # Comments: 728",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-24T11:23:22+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+    }
+   ],
+   "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 867 # Comments: 1091",
+   "category": "Düzenleme ve etik",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-23T19:17:45+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+    }
+   ],
+   "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1616 # Comments: 564",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Why tech made us feel insane this year",
+   "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "type": "Haber",
+   "score": 5.0,
+   "date": "2026-12-24T16:01:28+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+    }
+   ],
+   "summary": "Teknoloji sektöründeki sıra dışı gelişmeler ve gariplikler her geçen yıl daha az eğlenceli hale geliyor. Özellikle yapay zekânın çevrimdışı dünyada yaygınlaşması bu hissiyatı daha da artırıyor.",
+   "category": "Düzenleme ve etik",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "type": "Topluluk",
+   "score": 4.85,
+   "date": "2026-12-24T19:48:05+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    }
+   ],
+   "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 570 # Comments: 189",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "type": "Topluluk",
+   "score": 4.51,
+   "date": "2026-12-24T15:42:51+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+    }
+   ],
+   "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 502 # Comments: 231",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Mobilite girişimi Bounce, 27 milyon dolar yatırım aldı",
+   "link": "https://webrazzi.com/2026/12/24/mobilite-girisimi-bounce-27-milyon-dolar-yatirim-aldi/",
+   "type": "Haber",
+   "score": 4.0,
+   "date": "2026-12-24T13:15:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/24/mobilite-girisimi-bounce-27-milyon-dolar-yatirim-aldi/"
+    }
+   ],
+   "summary": "Hindistan merkezli mobilite girişimi Bounce, 27 milyon dolarlık yeni bir yatırım aldı. Sofina liderliğinde gerçekleşen yatırım turuna Razor Capital, Accel ve B Capital gibi yatırımcılar da katıldı.",
+   "category": "Şirket ve iş dünyası",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+   "link": "https://arxiv.org/abs/2612.39826",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.39826"
+    }
+   ],
+   "summary": "Hareket halindeki gemilerin uydu üzerinden izlenmesi için bağımlılık odaklı artımlı bakım yöntemi (DAIM) geliştirildi. Bu yöntem, AIS raporları ve görüntüleme talepleri değiştikçe geometrik görünürlük pencerelerini ve yürütme zarflarını verimli şekilde güncelliyor.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+   "link": "https://arxiv.org/abs/2612.39856",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.39856"
+    }
+   ],
+   "summary": "Büyük dil modeli uygulamalarındaki maliyet tasarruflarını doğrulanabilir şekilde ölçmek amacıyla açık çekirdekli BV-SALA adlı SDK ve ağ geçidi tanıtıldı. Sistem, kullanım maliyetlerini ayrık faturalandırma kategorileriyle takip ederek liste fiyatı maliyetlerinde belirgin bir azalma sağlandığını ortaya koyuyor.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "A full 0-click AirDrop chain from a TLS bug",
+   "link": "https://calif.io/research/airdrop",
+   "type": "Topluluk",
+   "score": 3.67,
+   "date": "2026-12-24T21:42:31+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://calif.io/research/airdrop"
+    }
+   ],
+   "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 334 # Comments: 95",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "link": "https://mackgrenfell.com/berlin-wall",
+   "type": "Topluluk",
+   "score": 3.38,
+   "date": "2026-12-24T11:07:04+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://mackgrenfell.com/berlin-wall"
+    }
+   ],
+   "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 277 # Comments: 96",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "type": "Topluluk",
+   "score": 3.38,
+   "date": "2026-12-23T23:50:16+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"
+    }
+   ],
+   "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 276 # Comments: 470",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+   "type": "Topluluk",
+   "score": 3.31,
+   "date": "2026-12-24T17:05:01+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
+    }
+   ],
+   "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 263 # Comments: 125",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Show HN: Say Sans – see how English sounds",
+   "link": "https://adam.am/saysans/",
+   "type": "Topluluk",
+   "score": 3.18,
+   "date": "2026-12-23T20:34:29+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://adam.am/saysans/"
+    }
+   ],
+   "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 236 # Comments: 124",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "The IBM mainframe: How it runs and why it survives (2023)",
+   "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+   "type": "Topluluk",
+   "score": 2.93,
+   "date": "2026-12-24T03:58:11+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/"
+    }
+   ],
+   "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 186 # Comments: 89",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+   "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+   "type": "Topluluk",
+   "score": 2.91,
+   "date": "2026-12-23T20:50:59+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html"
+    }
+   ],
+   "summary": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 182 # Comments: 91",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "What's New in Ruby 4.1",
+   "link": "https://nithinbekal.com/posts/ruby-4-1/",
+   "type": "Topluluk",
+   "score": 2.9,
+   "date": "2026-12-25T02:58:54+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://nithinbekal.com/posts/ruby-4-1/"
+    }
+   ],
+   "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 179 # Comments: 65",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "I built a live commentator for my kids' table hockey game",
+   "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+   "type": "Topluluk",
+   "score": 2.84,
+   "date": "2026-12-24T10:33:33+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/"
+    }
+   ],
+   "summary": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 168 # Comments: 26",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "I spent three months investigating Pangram's false positives",
+   "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+   "type": "Topluluk",
+   "score": 2.81,
+   "date": "2026-12-23T14:39:11+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
+    }
+   ],
+   "summary": "Article URL: https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/ Comments URL: https://news.ycombinator.com/item?id=51023662 Points: 163 # Comments: 90",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-24T16:13:17+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    }
+   ],
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-24T13:08:03+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    }
+   ],
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A varie",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-24T22:32:42+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    }
+   ],
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+   "link": "https://arxiv.org/abs/2612.39812",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.39812"
+    }
+   ],
+   "summary": "arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such FO",
+   "category": "Şirket ve iş dünyası",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+   "link": "https://arxiv.org/abs/2612.39832",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.39832"
+    }
+   ],
+   "summary": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. ",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+   "link": "https://arxiv.org/abs/2612.39875",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.39875"
+    }
+   ],
+   "summary": "arXiv:2612.39875v1 Announce Type: new Abstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion code NIMROD, with one sma",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Learning with Erasures",
+   "link": "https://arxiv.org/abs/2612.39885",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.39885"
+    }
+   ],
+   "summary": "arXiv:2612.39885v1 Announce Type: new Abstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which conce",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+   "link": "https://arxiv.org/abs/2612.39913",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.39913"
+    }
+   ],
+   "summary": "arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under paralle",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Scaling Laws of Machine Learning Conference Peer Review",
+   "link": "https://arxiv.org/abs/2612.39915",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.39915"
+    }
+   ],
+   "summary": "arXiv:2612.39915v1 Announce Type: new Abstract: Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions with a",
+   "category": "Düzenleme ve etik",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+   "link": "https://arxiv.org/abs/2612.39928",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.39928"
+    }
+   ],
+   "summary": "arXiv:2612.39928v1 Announce Type: new Abstract: Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex tab",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",
+   "link": "https://arxiv.org/abs/2612.39951",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.39951"
+    }
+   ],
+   "summary": "arXiv:2612.39951v1 Announce Type: new Abstract: When several algorithms fit the data, does weight decay decide which one training learns? In bilinear networks each hidden unit computes one product, making any zero-error network an explicit algorithm such as 8-product schoolbook or 7-product Strassen",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
+  {
+   "title": "Interpreting a multi-device brain foundation model with the Jacobian lens",
+   "link": "https://arxiv.org/abs/2612.39959",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.39959"
+    }
+   ],
+   "summary": "arXiv:2612.39959v1 Announce Type: new Abstract: Brain activity can be measured with a range of recording devices, e.g.~electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG), functional MRI (fMRI), and functional near-infrared spectroscopy (fNIRS). Although these can pro",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-25"
+  },
   {
    "title": "A Sonnet for Another Machine",
    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
