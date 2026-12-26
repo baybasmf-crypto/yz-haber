@@ -1,6 +1,380 @@
 {
- "updated": "2026-12-25T11:20:03.955473+00:00",
+ "updated": "2026-12-26T10:49:39.042387+00:00",
  "items": [
+  {
+   "title": "Freenet 1.0",
+   "link": "https://freenet.org/about/news/freenet-1-0/",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-25T18:01:56+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://freenet.org/about/news/freenet-1-0/"
+    }
+   ],
+   "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 1143 # Comments: 389",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Found a backdoor on my NixOS laptop",
+   "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-25T14:59:10+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+    }
+   ],
+   "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 606 # Comments: 472",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "The Grug Brained Developer (2022)",
+   "link": "https://grugbrain.dev/",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-25T13:35:44+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://grugbrain.dev/"
+    }
+   ],
+   "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 668 # Comments: 207",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "End of an Era",
+   "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "type": "Topluluk",
+   "score": 4.25,
+   "date": "2026-12-25T21:29:57+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+    }
+   ],
+   "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 449 # Comments: 398",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "link": "https://news.ycombinator.com/item?id=51053147",
+   "type": "Topluluk",
+   "score": 4.14,
+   "date": "2026-12-25T19:53:20+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51053147"
+    }
+   ],
+   "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read th",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "type": "Topluluk",
+   "score": 3.92,
+   "date": "2026-12-25T19:58:31+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+    }
+   ],
+   "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 384 # Comments: 245",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Inference Cooperative",
+   "link": "https://docs.inference.coop/",
+   "type": "Topluluk",
+   "score": 3.88,
+   "date": "2026-12-25T15:49:54+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://docs.inference.coop/"
+    }
+   ],
+   "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 377 # Comments: 128",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "link": "https://news.ycombinator.com/item?id=51050528",
+   "type": "Topluluk",
+   "score": 3.55,
+   "date": "2026-12-25T15:34:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51050528"
+    }
+   ],
+   "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your accou",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "A proposal for a new KDE design system",
+   "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "type": "Topluluk",
+   "score": 3.12,
+   "date": "2026-12-25T04:38:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"
+    }
+   ],
+   "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 225 # Comments: 109",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "C-Portify: USB-B to USB-C conversion kit",
+   "link": "https://github.com/1c3d1v3r/C-Portify",
+   "type": "Topluluk",
+   "score": 3.09,
+   "date": "2026-12-25T09:12:35+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://github.com/1c3d1v3r/C-Portify"
+    }
+   ],
+   "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 218 # Comments: 61",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Evil Attractor States in LLMs",
+   "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "type": "Topluluk",
+   "score": 3.0,
+   "date": "2026-12-25T23:17:07+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+    }
+   ],
+   "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 199 # Comments: 126",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Challenging projects every programmer should try (2019)",
+   "link": "https://austinhenley.com/blog/challengingprojects.html",
+   "type": "Topluluk",
+   "score": 2.98,
+   "date": "2026-12-25T18:26:27+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://austinhenley.com/blog/challengingprojects.html"
+    }
+   ],
+   "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 197 # Comments: 95",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+   "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+   "type": "Topluluk",
+   "score": 2.96,
+   "date": "2026-12-25T14:05:26+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0"
+    }
+   ],
+   "summary": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 193 # Comments: 59",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "link": "https://github.com/daedlock/hyperbox",
+   "type": "Topluluk",
+   "score": 2.92,
+   "date": "2026-12-25T20:26:59+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://github.com/daedlock/hyperbox"
+    }
+   ],
+   "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 185 # Comments: 102",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "type": "Topluluk",
+   "score": 2.92,
+   "date": "2026-12-25T18:32:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
+    }
+   ],
+   "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 183 # Comments: 21",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "I Built a Ruby Compiler",
+   "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "type": "Topluluk",
+   "score": 2.77,
+   "date": "2026-12-25T20:05:39+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+    }
+   ],
+   "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 155 # Comments: 91",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Post-Millennium Problem 1",
+   "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+   "type": "Topluluk",
+   "score": 2.75,
+   "date": "2026-12-25T14:11:51+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/"
+    }
+   ],
+   "summary": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/ Comments URL: https://news.ycombinator.com/item?id=51049767 Points: 151 # Comments: 58",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-26T02:00:37+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+    }
+   ],
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-25T23:25:29+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    }
+   ],
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "Google, Antigravity kullanıcılarının Gemini kullanım limitlerini sıfırladı",
+   "link": "https://webrazzi.com/2026/12/25/google-antigravity-kullanicilarinin-gemini-kullanim-limitlerini-sifirladi/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-25T14:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/25/google-antigravity-kullanicilarinin-gemini-kullanim-limitlerini-sifirladi/"
+    }
+   ],
+   "summary": "Google, yapay zeka ajanlarıyla yazılım geliştirmeye imkan tanıyan Antigravity platformunun kullanıcılarına Noel sürprizi yaptı. Şirket, 24 Aralık'ta platformdaki Gemini modellerinin kullanım limitleri...",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "SpaceX'in 2027'de Nvidia'dan 250 milyar dolarlık çip satın alması bekleniyor",
+   "link": "https://webrazzi.com/2026/12/25/spacexin-2027de-nvidiadan-250-milyar-dolarlik-cip-satin-almasi-bekleniyor/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-25T13:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/25/spacexin-2027de-nvidiadan-250-milyar-dolarlik-cip-satin-almasi-bekleniyor/"
+    }
+   ],
+   "summary": "Elon Musk'ın uzay şirketi SpaceX'in, 2027 yılında Nvidia'dan yaklaşık 250 milyar dolar değerinde çip satın alması bekleniyor. The New York Times'ın haberine göre bu tutar, Nvidia'nın 2027 yılı için ön...",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
+  {
+   "title": "WhatsApp, sohbetlerde kuantum sonrası şifreleme korumasını devreye alıyor",
+   "link": "https://webrazzi.com/2026/12/25/whatsapp-sohbetlerde-kuantum-sonrasi-sifreleme-korumasini-devreye-aliyor/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-25T11:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/25/whatsapp-sohbetlerde-kuantum-sonrasi-sifreleme-korumasini-devreye-aliyor/"
+    }
+   ],
+   "summary": "WhatsApp, bire bir sohbetlerde uçtan uca şifrelemeyi güçlendirmek için hibrit kuantum sonrası korumayı kullanıma sunmaya başladı. Meta tarafından duyurulan güncelleme, mevcut şifreleme yöntemlerini ge...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-26"
+  },
   {
    "title": "Trump, Çin'in yapay zeka çiplerine erişimini kısıtlayan yasa tasarısını imzalayacak",
    "link": "https://webrazzi.com/2026/12/25/trump-cinin-yapay-zeka-ciplerine-erisimini-kisitlayan-yasa-tasarisini-imzalayacak/",
