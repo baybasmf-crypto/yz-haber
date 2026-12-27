@@ -1,6 +1,244 @@
 {
- "updated": "2026-12-26T10:49:39.042387+00:00",
+ "updated": "2026-12-27T10:57:04.986538+00:00",
  "items": [
+  {
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-26T16:19:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    }
+   ],
+   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1049 # Comments: 405",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "The bitter lesson of biology: Compute doesn’t always win",
+   "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "type": "Topluluk",
+   "score": 4.0,
+   "date": "2026-12-26T14:51:39+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"
+    }
+   ],
+   "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 400 # Comments: 407",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "type": "Topluluk",
+   "score": 3.67,
+   "date": "2026-12-26T20:01:22+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+    }
+   ],
+   "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 333 # Comments: 24",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+   "type": "Topluluk",
+   "score": 3.63,
+   "date": "2026-12-26T00:31:37+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
+    }
+   ],
+   "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 327 # Comments: 76",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "Roughly Here: Finds where you are from network delay alone",
+   "link": "https://roughlyhere.com/",
+   "type": "Topluluk",
+   "score": 3.54,
+   "date": "2026-12-25T20:55:43+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://roughlyhere.com/"
+    }
+   ],
+   "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 307 # Comments: 131",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+   "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+   "type": "Topluluk",
+   "score": 3.15,
+   "date": "2026-12-26T06:07:48+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+    }
+   ],
+   "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 230 # Comments: 66",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "type": "Topluluk",
+   "score": 3.0,
+   "date": "2026-12-26T17:35:31+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+    }
+   ],
+   "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 199 # Comments: 84",
+   "category": "Düzenleme ve etik",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "UK Pirate Radio – Archive of British pirate radio stations",
+   "link": "https://ukpirateradio.co.uk/",
+   "type": "Topluluk",
+   "score": 2.96,
+   "date": "2026-12-26T20:44:20+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://ukpirateradio.co.uk/"
+    }
+   ],
+   "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 192 # Comments: 53",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+   "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+   "type": "Topluluk",
+   "score": 2.86,
+   "date": "2026-12-26T21:18:28+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
+    }
+   ],
+   "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 172 # Comments: 42",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "C/C++: Faster Than Light Compiler",
+   "link": "https://rysana.com/ftlc",
+   "type": "Topluluk",
+   "score": 2.84,
+   "date": "2026-12-26T20:23:20+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://rysana.com/ftlc"
+    }
+   ],
+   "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 169 # Comments: 152",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "State of Obsidian 2026",
+   "link": "https://obsidian.md/2026/",
+   "type": "Topluluk",
+   "score": 2.75,
+   "date": "2026-12-26T21:54:54+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://obsidian.md/2026/"
+    }
+   ],
+   "summary": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 150 # Comments: 89",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-26T21:30:32+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    }
+   ],
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-26T18:25:12+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    }
+   ],
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "category": "Düzenleme ve etik",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
+  {
+   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "link": "https://spectrum.ieee.org/analog-ai-chips",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-26T15:00:02+00:00",
+   "sources": [
+    {
+     "name": "IEEE Spectrum",
+     "link": "https://spectrum.ieee.org/analog-ai-chips"
+    }
+   ],
+   "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-27"
+  },
   {
    "title": "Freenet 1.0",
    "link": "https://freenet.org/about/news/freenet-1-0/",
