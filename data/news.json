@@ -1,6 +1,431 @@
 {
- "updated": "2026-12-27T10:57:04.986538+00:00",
+ "updated": "2026-12-28T12:48:46.638859+00:00",
  "items": [
+  {
+   "title": "I'm Exhausted",
+   "link": "https://news.ycombinator.com/item?id=51083345",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-28T07:38:47+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51083345"
+    }
+   ],
+   "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this chan",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-28T02:32:15+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://twitter.com/addyosmani/status/2137276318526148657"
+    }
+   ],
+   "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1712 # Comments: 480",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "link": "http://chunkofcoal.com/posts/gpu-json/",
+   "type": "Topluluk",
+   "score": 5.0,
+   "date": "2026-12-27T16:51:00+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "http://chunkofcoal.com/posts/gpu-json/"
+    }
+   ],
+   "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 599 # Comments: 103",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Pulling up the ladder, locking down the future",
+   "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-27T15:02:38+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+    }
+   ],
+   "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1530 # Comments: 634",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "New Collision Attacks on SHA-512",
+   "link": "https://eprint.iacr.org/2026/3595",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-27T11:10:56+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://eprint.iacr.org/2026/3595"
+    }
+   ],
+   "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 628 # Comments: 189",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "link": "https://axxzywastaken.github.io/aurora-feed/",
+   "type": "Topluluk",
+   "score": 4.88,
+   "date": "2026-12-28T00:56:44+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://axxzywastaken.github.io/aurora-feed/"
+    }
+   ],
+   "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 575 # Comments: 295",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Writing Leads to Thinking",
+   "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+   "type": "Topluluk",
+   "score": 4.52,
+   "date": "2026-12-28T02:59:06+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
+    }
+   ],
+   "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 503 # Comments: 116",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "U.S. Has Launched Military Strike on Cuba",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "type": "Topluluk",
+   "score": 4.16,
+   "date": "2026-12-28T09:09:05+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+    }
+   ],
+   "summary": "Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military Comments URL: https://news.ycombinator.com/item?id=51084326 Points: 432 # Comments: 365",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "type": "Topluluk",
+   "score": 4.07,
+   "date": "2026-12-27T13:29:24+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    }
+   ],
+   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 414 # Comments: 323",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "link": "https://tinyapps.org/",
+   "type": "Topluluk",
+   "score": 3.99,
+   "date": "2026-12-27T13:45:12+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://tinyapps.org/"
+    }
+   ],
+   "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 398 # Comments: 81",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "type": "Topluluk",
+   "score": 3.4,
+   "date": "2026-12-27T15:05:27+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://events.ccc.de/congress/2026/infos/startpage.html"
+    }
+   ],
+   "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 280 # Comments: 130",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+   "link": "https://status.ansible.community",
+   "type": "Topluluk",
+   "score": 2.86,
+   "date": "2026-12-28T00:46:43+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://status.ansible.community"
+    }
+   ],
+   "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 172 # Comments: 67",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "I Give Up on Games",
+   "link": "https://ivysly.com/blog/i-give-up-on-games",
+   "type": "Topluluk",
+   "score": 2.84,
+   "date": "2026-12-28T10:49:57+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://ivysly.com/blog/i-give-up-on-games"
+    }
+   ],
+   "summary": "Article URL: https://ivysly.com/blog/i-give-up-on-games Comments URL: https://news.ycombinator.com/item?id=51085372 Points: 168 # Comments: 138",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Ask HN: What are you building in your Christmas holidays?",
+   "link": "https://news.ycombinator.com/item?id=51080177",
+   "type": "Topluluk",
+   "score": 2.77,
+   "date": "2026-12-28T01:14:56+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51080177"
+    }
+   ],
+   "summary": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like this for, right? Video: https://www.youtube.com/watch?v=cS_yhG3PGwI PS: Also, belated Merry Christm",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "type": "Topluluk",
+   "score": 2.75,
+   "date": "2026-12-28T00:19:36+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+    }
+   ],
+   "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 150 # Comments: 92",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-27T22:15:00+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    }
+   ],
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-27T19:32:22+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    }
+   ],
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-27T17:00:00+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    }
+   ],
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "MehirApp, 7,5 milyon dolar değerlemeyle köprü yatırım aldı",
+   "link": "https://webrazzi.com/2026/12/28/mehirapp-7-5-milyon-dolar-degerlemeyle-kopru-yatirim-aldi/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-28T12:10:22+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/28/mehirapp-7-5-milyon-dolar-degerlemeyle-kopru-yatirim-aldi/"
+    }
+   ],
+   "summary": "Evlilik finansmanı ve tasarruf çözümleri geliştiren MehirApp, GATE Group Yönetim Kurulu Başkanı Mustafa Cihat Durmuş'tan köprü yatırım aldı. Ocak 2025'teki ilk yatırım turunda 5,8 milyon dolar değerle...",
+   "category": "Şirket ve iş dünyası",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Trump, çip ihracatını kısıtlayan yasa tasarısını imzalamayacağını açıkladı",
+   "link": "https://webrazzi.com/2026/12/28/trump-cip-ihracatini-kisitlayan-yasa-tasarisini-imzalamayacagini-acikladi/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-28T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/28/trump-cip-ihracatini-kisitlayan-yasa-tasarisini-imzalamayacagini-acikladi/"
+    }
+   ],
+   "summary": "ABD Başkanı Donald Trump, gelişmiş yapay zeka çiplerinin ihracatına yönelik kısıtlamaları sıkılaştıran Export Controls Modernization Act of 2026 (2026 İhracat Kontrollerinin Modernizasyonu Yasası)isi...",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "SK hynix, HBM4E belleklerinin seri üretimine başladı",
+   "link": "https://webrazzi.com/2026/12/28/sk-hynix-hbm4e-belleklerinin-seri-uretimine-basladi/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-28T10:45:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/28/sk-hynix-hbm4e-belleklerinin-seri-uretimine-basladi/"
+    }
+   ],
+   "summary": "Güney Kore merkezli çip üreticisi SK hynix, yapay zeka çiplerinde kullanılacak yeni nesil yüksek bant genişlikli bellek teknolojisi HBM4E'nin 8 katmanlı versiyonunun seri üretimine başladığını duyurdu...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Mistral AI siber saldırıya uğradı: Kullanıcı verileri risk altında",
+   "link": "https://webrazzi.com/2026/12/28/mistral-ai-siber-saldiriya-ugradi-kullanici-verileri-risk-altinda/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-28T09:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/28/mistral-ai-siber-saldiriya-ugradi-kullanici-verileri-risk-altinda/"
+    }
+   ],
+   "summary": "Fransa merkezli yapay zeka girişimi Mistral AI, 27 Aralık'ta yaptığı açıklamada bir güvenlik ihlali yaşadığını doğruladı. Şirket, olayın birkaç saat içinde kontrol altına alındığını ve platformun güve...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Mastercard Lighthouse Türkiye'nin üçüncü dönemine seçilen 6 girişim",
+   "link": "https://webrazzi.com/2026/12/28/mastercard-lighthouse-turkiye-nin-ucuncu-donemine-secilen-6-girisim/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-28T09:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/28/mastercard-lighthouse-turkiye-nin-ucuncu-donemine-secilen-6-girisim/"
+    }
+   ],
+   "summary": "Mastercard Lighthouse Türkiye Girişim Hızlandırma Programı'nın üçüncü döneminde yer alacak 6 girişim belli oldu. Üç yılda 400'e yakın başvuru alan program, seçilen girişimlere 14 hafta boyunca eğitim,...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Google, Gemini'ın şifreleme sistemlerini kırmasını önlemek için harekete geçti",
+   "link": "https://webrazzi.com/2026/12/28/google-geminiin-sifreleme-sistemlerini-kirmasini-onlemek-icin-harekete-gecti/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-28T08:15:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/28/google-geminiin-sifreleme-sistemlerini-kirmasini-onlemek-icin-harekete-gecti/"
+    }
+   ],
+   "summary": "Google DeepMind, yapay zekanın kriptografi alanında oluşturduğu güvenlik risklerine karşı yeni adımlar atıyor. Şirket, yaptığı açıklamada Gemini modellerinin yaygın olarak kullanılan kriptografik sist...",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
+  {
+   "title": "Türkçe odaklı 34,3 milyar parametreli yapay zeka modeli geliştiren yerli girişim: Magibu AI",
+   "link": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-28T07:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/"
+    }
+   ],
+   "summary": "Türkiye'de Türkçe odaklı büyük dil modelleri geliştiren girişimlere bir yenisi daha ekleniyor. Dr. Mehmet Ali Bayram tarafından kurulan İstanbul merkezli Magibu AI, Türkçe dil modelleri, metin işleme ...",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-28"
+  },
   {
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
