@@ -1,6 +1,890 @@
 {
- "updated": "2026-12-28T12:48:46.638859+00:00",
+ "updated": "2026-12-29T12:00:07.208832+00:00",
  "items": [
+  {
+   "title": "Removing a fraud prevention test from Claude",
+   "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-29T01:18:53+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    }
+   ],
+   "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 760 # Comments: 554",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "link": "https://github.com/LayoutXML/Umber-Finch-check",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-28T20:36:56+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://github.com/LayoutXML/Umber-Finch-check"
+    }
+   ],
+   "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 995 # Comments: 337",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Time to DeClaude",
+   "link": "https://de-claude.net/",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-28T20:36:07+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://de-claude.net/"
+    }
+   ],
+   "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1790 # Comments: 426",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-28T20:16:25+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+    }
+   ],
+   "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 856 # Comments: 386",
+   "category": "Şirket ve iş dünyası",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "The Mind of a DeepSeek Engineer",
+   "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-28T19:51:59+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    }
+   ],
+   "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 681 # Comments: 313",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Claymation with Three.js",
+   "link": "https://github.com/fournarin/claymation",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-28T16:52:49+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://github.com/fournarin/claymation"
+    }
+   ],
+   "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 871 # Comments: 148",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Major breach of Ansible's official registry",
+   "link": "https://lava.security/blog/ansible-galaxy-compromise",
+   "type": "Topluluk",
+   "score": 4.96,
+   "date": "2026-12-28T17:00:54+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://lava.security/blog/ansible-galaxy-compromise"
+    }
+   ],
+   "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 591 # Comments: 162",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "What will enter the public domain in 2027?",
+   "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+   "type": "Topluluk",
+   "score": 4.46,
+   "date": "2026-12-28T19:39:32+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+    }
+   ],
+   "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 492 # Comments: 162",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "OpenRouter for Uncensored Models",
+   "link": "https://openuncensored.com",
+   "type": "Topluluk",
+   "score": 4.0,
+   "date": "2026-12-29T01:30:04+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://openuncensored.com"
+    }
+   ],
+   "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 400 # Comments: 139",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "QBasically",
+   "link": "https://www.qbasically.com/",
+   "type": "Topluluk",
+   "score": 3.37,
+   "date": "2026-12-28T15:40:59+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.qbasically.com/"
+    }
+   ],
+   "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 273 # Comments: 101",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "The recovery of the Morris Worm's original source code, after 38 years",
+   "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+   "type": "Topluluk",
+   "score": 3.26,
+   "date": "2026-12-28T22:13:22+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+    }
+   ],
+   "summary": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 253 # Comments: 50",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Humane",
+   "link": "https://www.yanirnulman.com/humane",
+   "type": "Topluluk",
+   "score": 3.25,
+   "date": "2026-12-29T01:13:50+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.yanirnulman.com/humane"
+    }
+   ],
+   "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 251 # Comments: 92",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Mosquito biting preferences at a large music festival",
+   "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+   "type": "Topluluk",
+   "score": 3.04,
+   "date": "2026-12-28T19:36:56+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875"
+    }
+   ],
+   "summary": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 207 # Comments: 112",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "type": "Resmi duyuru",
+   "score": 3.0,
+   "date": "2026-12-28T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    }
+   ],
+   "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-29T11:11:29+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    }
+   ],
+   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, w",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-28T15:13:10+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    }
+   ],
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
+   "category": "Düzenleme ve etik",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "I’m ready to hand my inbox over to AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-28T16:33:04+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+    }
+   ],
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "2026 was the year that AI changed security forever",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-28T13:00:38+00:00",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+    }
+   ],
+   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-28T22:30:28+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    }
+   ],
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-28T21:27:00+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    }
+   ],
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-28T20:33:01+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    }
+   ],
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+   "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-28T15:00:03+00:00",
+   "sources": [
+    {
+     "name": "IEEE Spectrum",
+     "link": "https://spectrum.ieee.org/neuromorphic-gadgets"
+    }
+   ],
+   "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new m",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "OpenAI'ın 1 trilyon dolarlık halka arz planı tehlikede",
+   "link": "https://webrazzi.com/2026/12/29/openai-in-1-trilyon-dolarlik-halka-arz-plani-tehlikede/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-29T11:45:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/29/openai-in-1-trilyon-dolarlik-halka-arz-plani-tehlikede/"
+    }
+   ],
+   "summary": "OpenAI'ın 2027 yılının ilk yarısında gerçekleştirmeyi hedeflediği halka arz, şirketin finansal performansı nedeniyle belirsizliğini koruyor. Financial Times'ın paylaştıklarına göre yatırımcılar, OpenA...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Bundle, 2026 özetini kendi hatalarıyla açtı",
+   "link": "https://webrazzi.com/2026/12/29/bundle-2026-ozetini-kendi-hatalariyla-acti/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-29T11:37:36+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/29/bundle-2026-ozetini-kendi-hatalariyla-acti/"
+    }
+   ],
+   "summary": "Bundle, 2026 özetine okurlarından dilediği bir özürle başladı. Ekip, Fed’in faizi sabit tuttuğunu bildirimde belirtmediği için 16 dakika sonra bir özür mesajı göndermişti.Ekibin yıl boyunca haber başl...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Ant Group'un yapay zeka şirketi Robbyant, 840 milyon dolar yatırım aldı",
+   "link": "https://webrazzi.com/2026/12/29/yapay-zeka-sirketi-robbyant-840-milyon-dolar-yatirim-aldi/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-29T10:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/29/yapay-zeka-sirketi-robbyant-840-milyon-dolar-yatirim-aldi/"
+    }
+   ],
+   "summary": "Yapay zeka şirketi Robbyant, 840 milyon dolar (6 milyar yuan) yatırım aldı. Çin merkezli şirketin 840 milyon dolarlık A serisi yatırım turunda 20'den fazla yatırımcı yer aldı. Ancak bu yatırımcıların ...",
+   "category": "Şirket ve iş dünyası",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "İstanbul ve İzmir'in toplu ulaşım ağını tek haritada buluşturan girişim: Karşıya",
+   "link": "https://webrazzi.com/2026/12/29/istanbul-ve-izmirin-toplu-ulasim-agini-tek-haritada-bulusturan-girisim-karsiya/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-29T09:15:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/29/istanbul-ve-izmirin-toplu-ulasim-agini-tek-haritada-bulusturan-girisim-karsiya/"
+    }
+   ],
+   "summary": "İstanbul ve İzmir'de toplu taşıma araçlarıyla yapılan yolculukları kolaylaştırmayı hedefleyen Karşıya, farklı ulaşım seçeneklerini üç boyutlu bir harita üzerinde bir araya getiriyor. Oğuz Rahman Erden...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "OpenAI, iPhone üzerinden uygulama geliştirmeyi sağlayan özelliği Codex'e ekledi",
+   "link": "https://webrazzi.com/2026/12/29/openai-iphone-uzerinden-uygulama-gelistirmeyi-saglayan-ozelligi-codex-e-ekledi/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-29T08:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/29/openai-iphone-uzerinden-uygulama-gelistirmeyi-saglayan-ozelligi-codex-e-ekledi/"
+    }
+   ],
+   "summary": "OpenAI, Codex Cloud'a iPhone ve iPad uygulamaları için canlı ön izleme özelliği getirdi. Yeni özellikle birlikte kullanıcılar, Mac bilgisayara ihtiyaç duymadan iPhone'larındaki ChatGPT üzerinden geliş...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Maçkolik'ten Mynet'i satın almak için 450 milyon TL'lik anlaşma",
+   "link": "https://webrazzi.com/2026/12/29/mackolik-ten-mynet-i-satin-almak-icin-450-milyon-tl-lik-anlasma/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-29T06:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/29/mackolik-ten-mynet-i-satin-almak-icin-450-milyon-tl-lik-anlasma/"
+    }
+   ],
+   "summary": "Spor teknolojileri ve dijital yayıncılık alanında faaliyet gösteren Maçkolik, Mynet'i satın almak üzere anlaşmaya vardığını duyurdu. Şirketin Kamuyu Aydınlatma Platformu'na (KAP) yaptığı açıklamaya gö...",
+   "category": "Şirket ve iş dünyası",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor",
+   "link": "https://webrazzi.com/2026/12/28/yapay-zeka-sohbet-botlari-kullanicilar-itiraz-ettiginde-tibbi-tavsiyelerini-degistirebiliyor/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-28T14:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/28/yapay-zeka-sohbet-botlari-kullanicilar-itiraz-ettiginde-tibbi-tavsiyelerini-degistirebiliyor/"
+    }
+   ],
+   "summary": "Yapay zeka sohbet botları, sağlıkla ilgili sorulara ilk yanıtlarında güvenli tavsiyeler verebiliyor. Ancak kullanıcıların bu tavsiyelere itiraz etmesi veya önerilen tıbbi müdahaleyi reddetmesi, modell...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Yapay zeka tabanlı arama motoru optimizasyon girişimi NetRanks, 1,2 milyon dolar yatırım aldı",
+   "link": "https://webrazzi.com/2026/12/28/yapay-zeka-tabanli-arama-motoru-optimizasyon-girisimi-netranks-1-2-milyon-dolar-yatirim-aldi/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-28T13:27:01+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/28/yapay-zeka-tabanli-arama-motoru-optimizasyon-girisimi-netranks-1-2-milyon-dolar-yatirim-aldi/"
+    }
+   ],
+   "summary": "Yapay zeka tabanlı arama motoru optimizasyon girişimi NetRanks, 1,2 milyon dolar yatırım aldı. Şirketin 1,2 milyon dolarlık tohum yatırım turu, Fark Labs ve Azimut Portföy iş birliğiyle kurulan Gelece...",
+   "category": "Düzenleme ve etik",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Canva: Tüketicilerin yüzde 74'ü yapay zeka üretimi görsellere ilgi göstermiyor",
+   "link": "https://webrazzi.com/2026/12/28/canva-tuketicilerin-yuzde-74-u-yapay-zeka-uretimi-gorsellere-ilgi-gostermiyor/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-28T13:15:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/28/canva-tuketicilerin-yuzde-74-u-yapay-zeka-uretimi-gorsellere-ilgi-gostermiyor/"
+    }
+   ],
+   "summary": "Canva'nın araştırmasına göre tüketiciler, markaların yapay zeka tarafından hazırlanmış izlenimi veren görsellerine mesafeli yaklaşıyor. Katılımcıların yüzde 74'ü bu tür görsellerin markaya olan ilgile...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Yerli mobil oyun stüdyosu Cypher Games, 75 milyon dolar yatırım aldı",
+   "link": "https://webrazzi.com/2026/12/28/yerli-mobil-oyun-studyosu-cypher-games-75-milyon-dolar-yatirim-aldi/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-28T13:07:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/28/yerli-mobil-oyun-studyosu-cypher-games-75-milyon-dolar-yatirim-aldi/"
+    }
+   ],
+   "summary": "İstanbul merkezli mobil oyun stüdyosu Cypher Games'in 30 milyon dolar yatırım aldığını 2025 yılının Ekim ayında sizlere aktarmıştık. Şirket, yeni bir yatırım haberiyle gündeme geldi. Cypher Games, Ser...",
+   "category": "Şirket ve iş dünyası",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+   "link": "https://arxiv.org/abs/2612.41482",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.41482"
+    }
+   ],
+   "summary": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full lengt",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Penelope Chess: Two Paths to Victory",
+   "link": "https://arxiv.org/abs/2612.41516",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.41516"
+    }
+   ],
+   "summary": "arXiv:2612.41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from t",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+   "link": "https://arxiv.org/abs/2612.41536",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.41536"
+    }
+   ],
+   "summary": "arXiv:2612.41536v1 Announce Type: new Abstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first o",
+   "category": "Araştırma",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+   "link": "https://arxiv.org/abs/2612.41541",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.41541"
+    }
+   ],
+   "summary": "arXiv:2612.41541v1 Announce Type: new Abstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. However",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+   "link": "https://arxiv.org/abs/2612.41563",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.41563"
+    }
+   ],
+   "summary": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "A Tractable Circuit Zoo",
+   "link": "https://arxiv.org/abs/2612.41599",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.41599"
+    }
+   ],
+   "summary": "arXiv:2612.41599v1 Announce Type: new Abstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of new representation la",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+   "link": "https://arxiv.org/abs/2612.41603",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.41603"
+    }
+   ],
+   "summary": "arXiv:2612.41603v1 Announce Type: new Abstract: Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-on",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+   "link": "https://arxiv.org/abs/2612.41617",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.41617"
+    }
+   ],
+   "summary": "arXiv:2612.41617v1 Announce Type: new Abstract: Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-quality solutions. This paper introduces a curriculum learning approach that leverages",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+   "link": "https://arxiv.org/abs/2612.41627",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.41627"
+    }
+   ],
+   "summary": "arXiv:2612.41627v1 Announce Type: new Abstract: Many scientific systems must choose what evidence to acquire before making a prediction. Most contextual-bandit and tool-routing methods compare candidate actions through a common task-level reward, which is insufficient when an action changes what can",
+   "category": "Düzenleme ve etik",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+   "link": "https://arxiv.org/abs/2612.41642",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.41642"
+    }
+   ],
+   "summary": "arXiv:2612.41642v1 Announce Type: new Abstract: Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a commo",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+   "link": "https://arxiv.org/abs/2612.41475",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.41475"
+    }
+   ],
+   "summary": "arXiv:2612.41475v1 Announce Type: new Abstract: Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced Weight Maximization (WM), a local, backward-phase-free",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis",
+   "link": "https://arxiv.org/abs/2612.41513",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.41513"
+    }
+   ],
+   "summary": "arXiv:2612.41513v1 Announce Type: new Abstract: Heterogeneous treatment effect estimation seeks to characterize how the effect of a treatment varies across individuals with different covariates, despite only one potential outcome being observed for each unit. Classical methods primarily target the c",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations",
+   "link": "https://arxiv.org/abs/2612.41519",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.41519"
+    }
+   ],
+   "summary": "arXiv:2612.41519v1 Announce Type: new Abstract: Reinforcement learning (RL) has shown considerable success in a wide range of decision-making problems, yet it often suffers from slow learning and sample inefficiency. Learning from demonstrations can alleviate these limitations by incorporating knowl",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Back to State: Explicit Physical State World Models for Continuous Control",
+   "link": "https://arxiv.org/abs/2612.41525",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.41525"
+    }
+   ],
+   "summary": "arXiv:2612.41525v1 Announce Type: new Abstract: Temporal difference learning for model predictive control (TD-MPC) and its recent variants achieve strong continuous control performance by learning task-oriented latent dynamics and performing short-horizon planning entirely in latent space. For state",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights",
+   "link": "https://arxiv.org/abs/2612.41547",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.41547"
+    }
+   ],
+   "summary": "arXiv:2612.41547v1 Announce Type: new Abstract: Networks with few-bit weights and activations are cheap to run but hard to train, because the derivative of rounding is zero almost everywhere. The standard remedy is the straight-through estimator (STE), a deliberate fiction in which the forward pass ",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
+   "link": "https://arxiv.org/abs/2612.41557",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.41557"
+    }
+   ],
+   "summary": "arXiv:2612.41557v1 Announce Type: new Abstract: Off-policy agents accumulate dormant units during training. In TD3 on six MuJoCo tasks, 57% of the units of a dense 1024-unit network and about half of the second-layer units of the standard 256-unit network end training active. With N:M weights from t",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices",
+   "link": "https://arxiv.org/abs/2612.41559",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.41559"
+    }
+   ],
+   "summary": "arXiv:2612.41559v1 Announce Type: new Abstract: Extended-reality (XR) headsets must predict head orientation to hide motion-to-photon latency. We present HeadPoseFormer, a compact transformer that predicts orientation 200 ms ahead for unseen users in the 9th Activity and Behavior Computing (ABC) Cha",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
+   "link": "https://arxiv.org/abs/2612.41589",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.41589"
+    }
+   ],
+   "summary": "arXiv:2612.41589v1 Announce Type: new Abstract: Large language models (LLMs) encode information about the correctness of code in their hidden states, and this information can be read out along a linear direction. The existing reading method extracts such a direction at every layer and keeps the sing",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "The Variance of Cross-Validation in the Proportional Regime: Exact Laws and Critical Learners",
+   "link": "https://arxiv.org/abs/2612.41595",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.41595"
+    }
+   ],
+   "summary": "arXiv:2612.41595v1 Announce Type: new Abstract: The usual standard error of K-fold cross-validation treats the n held-out losses as independent. They are not: losses in different folds are coupled through shared training points. When the effective number of parameters is proportional to n, this can ",
+   "category": "Düzenleme ve etik",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
+  {
+   "title": "Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging",
+   "link": "https://arxiv.org/abs/2612.41608",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-29T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.41608"
+    }
+   ],
+   "summary": "arXiv:2612.41608v1 Announce Type: new Abstract: Supervised fine-tuning (SFT) is widely used for downstream adaptation and often serves as initialization for further reinforcement learning (RL). Recently, several methods have improved SFT by upweighting tokens that are already familiar to the current",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-29"
+  },
   {
    "title": "I'm Exhausted",
    "link": "https://news.ycombinator.com/item?id=51083345",

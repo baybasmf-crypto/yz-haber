@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:48:46.638859+00:00",
+ "updated": "2026-12-29T12:00:07.208832+00:00",
  "sources": [
   {
    "name": "OpenAI",
@@ -14,7 +14,7 @@
   {
    "name": "Google AI",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "name": "Microsoft AI",
@@ -34,12 +34,12 @@
   {
    "name": "The Verge",
    "ok": true,
-   "count": 0
+   "count": 3
   },
   {
    "name": "Ars Technica",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "name": "TechCrunch",
@@ -49,27 +49,27 @@
   {
    "name": "IEEE Spectrum",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "name": "Webrazzi",
    "ok": true,
-   "count": 7
+   "count": 10
   },
   {
    "name": "arXiv cs.AI",
    "ok": true,
-   "count": 0
+   "count": 10
   },
   {
    "name": "arXiv cs.LG",
    "ok": true,
-   "count": 0
+   "count": 10
   },
   {
    "name": "Hacker News",
    "ok": true,
-   "count": 15
+   "count": 13
   }
  ]
 }
