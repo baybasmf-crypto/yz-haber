@@ -1,6 +1,1009 @@
 {
- "updated": "2026-12-29T12:00:07.208832+00:00",
+ "updated": "2026-12-30T11:33:41.706268+00:00",
  "items": [
+  {
+   "title": "Ask HN: Best short but information dense books?",
+   "link": "https://news.ycombinator.com/item?id=51109767",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-29T20:50:58+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51109767"
+    }
+   ],
+   "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short an",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-29T20:01:30+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    }
+   ],
+   "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1161 # Comments: 497",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Europe's Electricity, Live",
+   "link": "https://380kv.eu/",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-29T16:56:17+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://380kv.eu/"
+    }
+   ],
+   "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 765 # Comments: 341",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Unauthorized exfiltration from a testing environment",
+   "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-29T14:16:35+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    }
+   ],
+   "summary": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1679 # Comments: 848",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Why is everyone making the same game?",
+   "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "type": "Topluluk",
+   "score": 4.96,
+   "date": "2026-12-29T22:09:08+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
+    }
+   ],
+   "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 592 # Comments: 399",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "type": "Topluluk",
+   "score": 4.92,
+   "date": "2026-12-30T04:39:27+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+    }
+   ],
+   "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 583 # Comments: 240",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "link": "https://github.com/simeronAI/marlin",
+   "type": "Topluluk",
+   "score": 4.71,
+   "date": "2026-12-29T15:45:09+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://github.com/simeronAI/marlin"
+    }
+   ],
+   "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 542 # Comments: 135",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+   "type": "Topluluk",
+   "score": 3.62,
+   "date": "2026-12-29T17:06:32+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+    }
+   ],
+   "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 324 # Comments: 46",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+   "link": "https://news.ycombinator.com/item?id=51090202",
+   "type": "Topluluk",
+   "score": 3.58,
+   "date": "2026-12-28T16:44:20+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51090202"
+    }
+   ],
+   "summary": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full Disk Access isn't a",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "The next wave of software innovation will come from removing layers",
+   "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+   "type": "Topluluk",
+   "score": 3.48,
+   "date": "2026-12-29T15:33:56+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
+    }
+   ],
+   "summary": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 296 # Comments: 174",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "type": "Topluluk",
+   "score": 3.46,
+   "date": "2026-12-29T23:33:38+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+    }
+   ],
+   "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 293 # Comments: 24",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Small, quirky, needy: building language models from scratch [video]",
+   "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "type": "Topluluk",
+   "score": 3.37,
+   "date": "2026-12-29T16:30:26+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+    }
+   ],
+   "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 273 # Comments: 35",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "type": "Topluluk",
+   "score": 3.26,
+   "date": "2026-12-29T20:17:47+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+    }
+   ],
+   "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 253 # Comments: 41",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "We have forgotten that privacy is a means, not a goal [video]",
+   "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+   "type": "Topluluk",
+   "score": 3.15,
+   "date": "2026-12-29T19:14:09+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
+    }
+   ],
+   "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 229 # Comments: 121",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+   "link": "https://pentester.ca/blog/troomi",
+   "type": "Topluluk",
+   "score": 3.08,
+   "date": "2026-12-29T19:11:52+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://pentester.ca/blog/troomi"
+    }
+   ],
+   "summary": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 215 # Comments: 72",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "type": "Resmi duyuru",
+   "score": 3.0,
+   "date": "2026-12-29T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+    }
+   ],
+   "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "type": "Resmi duyuru",
+   "score": 3.0,
+   "date": "2026-12-29T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "Google AI",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    }
+   ],
+   "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+   "link": "https://john-leitch.github.io/win31.html",
+   "type": "Topluluk",
+   "score": 3.0,
+   "date": "2026-12-29T15:16:26+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://john-leitch.github.io/win31.html"
+    }
+   ],
+   "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in prod",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "String operations are evil",
+   "link": "https://boppreh.com/strings",
+   "type": "Topluluk",
+   "score": 2.98,
+   "date": "2026-12-29T21:29:12+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://boppreh.com/strings"
+    }
+   ],
+   "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 195 # Comments: 94",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+   "link": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+   "type": "Topluluk",
+   "score": 2.92,
+   "date": "2026-12-28T21:12:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to"
+    }
+   ],
+   "summary": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-t... https://archive.org/details/rave-tapes-1988-1991 https://archive.org/details/rave-tapes-1992 https://archive.org/details/rave-tapes-1993 https://archive.org/details/rave-tapes-1994 https://archive.org/details/rave-tapes-1995 Comments UR",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "A £6 radar motion sensor that detects people through a closed door",
+   "link": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+   "type": "Topluluk",
+   "score": 2.81,
+   "date": "2026-12-29T03:36:59+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
+    }
+   ],
+   "summary": "Article URL: https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/ Comments URL: https://news.ycombinator.com/item?id=51098506 Points: 163 # Comments: 35",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-30T11:00:48+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    }
+   ],
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 3",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-29T23:02:50+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    }
+   ],
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "PlayStation has been training AI on your personal data for months",
+   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-29T14:14:03+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    }
+   ],
+   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 2",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-29T14:17:59+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+    }
+   ],
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data center",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-30T00:02:26+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    }
+   ],
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-29T23:23:56+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+    }
+   ],
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-29T20:15:00+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    }
+   ],
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "category": "Şirket ve iş dünyası",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-29T16:05:00+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+    }
+   ],
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-29T15:45:00+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+    }
+   ],
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+   "link": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-29T23:09:36+00:00",
+   "sources": [
+    {
+     "name": "IEEE Spectrum",
+     "link": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations"
+    }
+   ],
+   "summary": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "The Top 5 AI Stories of 2026",
+   "link": "https://spectrum.ieee.org/top-ai-news-2026",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-29T14:00:03+00:00",
+   "sources": [
+    {
+     "name": "IEEE Spectrum",
+     "link": "https://spectrum.ieee.org/top-ai-news-2026"
+    }
+   ],
+   "summary": "The year’s most popular AI stories in Spectrum centered around two themes: How AI is changing the work of technical professionals, and just how scared of AI we should be. On the first count, readers were fascinated by articles about mathematicians and physicists grappling with hard questions about h",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Google, 2027'de yapay zeka çipi üretiminde Nvidia'yı yakalamayı hedefliyor",
+   "link": "https://webrazzi.com/2026/12/30/google-2027-de-yapay-zeka-cipi-uretiminde-nvidia-yi-yakalamayi-hedefliyor/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-30T11:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/30/google-2027-de-yapay-zeka-cipi-uretiminde-nvidia-yi-yakalamayi-hedefliyor/"
+    }
+   ],
+   "summary": "Yapay zeka çipleri pazarında uzun süredir hakim konumda olan Nvidia, müşterilerinin alternatif arayışlarıyla karşı karşıya. Google'ın kendi geliştirdiği çiplerin üretimini artırması, AMD'nin de altern...",
+   "category": "Donanım",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Yapı Kredi Step’ten Fiat Topolino ödüllü çekiliş! [Sponsorlu İçerik]",
+   "link": "https://webrazzi.com/2026/12/30/yapi-kredi-stepten-fiat-topolino-odullu-cekilis/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-30T10:49:36+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/30/yapi-kredi-stepten-fiat-topolino-odullu-cekilis/"
+    }
+   ],
+   "summary": "25 Aralık 2026 – 31 Ocak 2027 arasında sürdürülebilir tercihleriyle puan toplayan Step üyeleri, elektrikli Fiat Topolino çekilişine katılma şansı elde ediyor. Her 30 Step Puan için 1 çekiliş hakkı sun...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Wand, finansal veri şirketi Quantillium'u satın aldı",
+   "link": "https://webrazzi.com/2026/12/30/wand-ai-finansal-veri-sirketi-quantillium-u-satin-aldi/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-30T10:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/30/wand-ai-finansal-veri-sirketi-quantillium-u-satin-aldi/"
+    }
+   ],
+   "summary": "Otonom yapay zeka ajanları geliştiren Wand, finansal teknoloji şirketi Quantillium'u satın aldı. Satın alma kapsamında Wand, Quantillium'un küresel finansal veri altyapısını kendi yapay zeka platformu...",
+   "category": "Şirket ve iş dünyası",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Altman, Musk ve Zuckerberg dahil beş teknoloji CEO'su yapay zeka güvenliği için ABD Kongresi'nde ifade verecek",
+   "link": "https://webrazzi.com/2026/12/30/altman-musk-ve-zuckerberg-dahil-bes-teknoloji-ceosu-yapay-zeka-guvenligi-icin-abd-kongresinde-ifade-verecek/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-30T08:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/30/altman-musk-ve-zuckerberg-dahil-bes-teknoloji-ceosu-yapay-zeka-guvenligi-icin-abd-kongresinde-ifade-verecek/"
+    }
+   ],
+   "summary": "ABD Temsilciler Meclisi Enerji ve Ticaret Komitesi'nin yeni başkanı Frank Pallone, yapay zeka sektörünün önde gelen isimlerinin 9 Şubat 2027'de Kongre'de ifade vereceğini duyurdu. Söz konusu oturum, D...",
+   "category": "Şirket ve iş dünyası",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Sony, PlayStation kullanıcılarının verilerini yapay zeka eğitiminde kullanabilecek",
+   "link": "https://webrazzi.com/2026/12/30/sony-playstation-kullanicilarinin-verilerini-yapay-zeka-egitiminde-kullanabilecek/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-30T07:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/30/sony-playstation-kullanicilarinin-verilerini-yapay-zeka-egitiminde-kullanabilecek/"
+    }
+   ],
+   "summary": "Sony Interactive Entertainment, PlayStation kullanıcılarının kişisel verilerinin kullanım kapsamını genişletti. Paylaşılan bilgilere göre şirket, 26 Aralık itibarıyla PlayStation kullanıcılarına gönd...",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Tipsy, 1 milyar dolar değerleme üzerinden 30 milyon dolar yatırım aldı",
+   "link": "https://webrazzi.com/2026/12/29/tipsy-1-milyar-dolar-degerleme-uzerinden-30-milyon-dolar-yatirim-aldi/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-29T14:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/29/tipsy-1-milyar-dolar-degerleme-uzerinden-30-milyon-dolar-yatirim-aldi/"
+    }
+   ],
+   "summary": "Yapay zeka destekli arkadaşlık uygulaması Tipsy, 30 milyon dolar yatırım aldı. Şirketin 30 milyon dolarlık yatırım turuna 5Y Capital liderlik etti. Çin merkezli Tipsy'nin yatırım turunda Makers Fund, ...",
+   "category": "Şirket ve iş dünyası",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
+   "link": "https://webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi/",
+   "type": "Haber",
+   "score": 1.0,
+   "date": "2026-12-29T13:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi/"
+    }
+   ],
+   "summary": "Anthropic, yapay zeka asistanı Claude'un masaüstü uygulamasına kullanıcılarına önceden duyurmadan eklediği bir cihaz denetleme mekanizmasını, geliştiricilerin tepkilerinin ardından kaldırdı. Umber Fin...",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+   "link": "https://arxiv.org/abs/2612.45468",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.45468"
+    }
+   ],
+   "summary": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+   "link": "https://arxiv.org/abs/2612.45484",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.45484"
+    }
+   ],
+   "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "link": "https://arxiv.org/abs/2612.45506",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.45506"
+    }
+   ],
+   "summary": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs). One ju",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "link": "https://arxiv.org/abs/2612.45519",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.45519"
+    }
+   ],
+   "summary": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoising. The scattering lo",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "link": "https://arxiv.org/abs/2612.45553",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.45553"
+    }
+   ],
+   "summary": "arXiv:2612.45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends on links that are rarely checked together: equipment, requirements, maintenance ",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+   "link": "https://arxiv.org/abs/2612.45556",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.45556"
+    }
+   ],
+   "summary": "arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in ",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+   "link": "https://arxiv.org/abs/2612.45560",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.45560"
+    }
+   ],
+   "summary": "arXiv:2612.45560v1 Announce Type: new Abstract: Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individua",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+   "link": "https://arxiv.org/abs/2612.45601",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.45601"
+    }
+   ],
+   "summary": "arXiv:2612.45601v1 Announce Type: new Abstract: Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant latency requirements remain",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+   "link": "https://arxiv.org/abs/2612.45611",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.45611"
+    }
+   ],
+   "summary": "arXiv:2612.45611v1 Announce Type: new Abstract: Cloud platforms have become the primary infrastructure for deploying and serving large language models. However, service providers may deviate from client-specified settings during inference while still generating seemingly correct results. Although pr",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+   "link": "https://arxiv.org/abs/2612.45685",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.45685"
+    }
+   ],
+   "summary": "arXiv:2612.45685v1 Announce Type: new Abstract: A random screening rule decides whether a training label is verified. Once verification closes, further rule evaluations can only explain why an item was selected. How much can such evaluations improve learning? We give matching minimax bounds for agno",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models",
+   "link": "https://arxiv.org/abs/2612.45397",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.45397"
+    }
+   ],
+   "summary": "arXiv:2612.45397v1 Announce Type: new Abstract: Optimizer comparisons for language-model pretraining depend on the tuning protocol, the training budget, and whether cost is counted in tokens or in time. We compare AdamW, Muon, Shampoo, and sampled-Fisher K-FAC on Transformer and Mamba-2 language mod",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+   "link": "https://arxiv.org/abs/2612.45398",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.45398"
+    }
+   ],
+   "summary": "arXiv:2612.45398v1 Announce Type: new Abstract: Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact expressivity parity ($\\mathcal{F}_{\\mathcal{L}}=\\mathcal{F}_0$) across ten multifidelity physics tasks",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+   "link": "https://arxiv.org/abs/2612.45402",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.45402"
+    }
+   ],
+   "summary": "arXiv:2612.45402v1 Announce Type: new Abstract: The rapid advancement of generative artificial intelligence has catalyzed a paradigm shift in quantitative finance, transitioning from traditional point forecasting toward comprehensive financial time-series generation (FTSG) across extrapolation, impu",
+   "category": "Şirket ve iş dünyası",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
+   "link": "https://arxiv.org/abs/2612.45444",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.45444"
+    }
+   ],
+   "summary": "arXiv:2612.45444v1 Announce Type: new Abstract: Compressed air is a widely used but energy-intensive utility in industry, making demand forecasting an important lever for energy efficiency and intelligent system control. In addition to enabling smarter compressor scheduling, short-term forecasts sup",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Machine Learning-Based Radon Monitoring System",
+   "link": "https://arxiv.org/abs/2612.45478",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.45478"
+    }
+   ],
+   "summary": "arXiv:2612.45478v1 Announce Type: new Abstract: Radon (Rn) is a biological threat to cells due to its radioactivity. It is capable of penetrating the human body and damaging cellular DNA, causing mutations and interfering with cellular dy-namics. Human exposure to high concentrations of Rn should, t",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
+   "link": "https://arxiv.org/abs/2612.45481",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.45481"
+    }
+   ],
+   "summary": "arXiv:2612.45481v1 Announce Type: new Abstract: Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling, demanding global topological validity and rapid throu",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Learning Coordinate Systems in Finite-Field Neural Networks: Sample Complexity, Representation and Arithmetic Limitations",
+   "link": "https://arxiv.org/abs/2612.45490",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.45490"
+    }
+   ],
+   "summary": "arXiv:2612.45490v1 Announce Type: new Abstract: A classifier can recover the right projections and still misclassify inputs. We isolate the effects of projection choice, threshold fitting and modular aggregation on six synthetic tasks over prime fields. Our procedure ranks projection magnitudes by a",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
+   "link": "https://arxiv.org/abs/2612.45524",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.45524"
+    }
+   ],
+   "summary": "arXiv:2612.45524v1 Announce Type: new Abstract: Prior-fitted networks (PFNs) for graphs classify nodes on arbitrary graphs in a single forward pass. However, how their predictions are formed across layers remains unclear. For tabular foundation models, mechanistic studies show that depth performs it",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
+   "link": "https://arxiv.org/abs/2612.45532",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.45532"
+    }
+   ],
+   "summary": "arXiv:2612.45532v1 Announce Type: new Abstract: Pretrained time-series foundation models typically execute the same sequence of blocks once, independent of what the forecasting task is. But different tasks may benefit from spending additional computation, possibly at different locations within a fro",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
+  {
+   "title": "Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs",
+   "link": "https://arxiv.org/abs/2612.45533",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-30T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.45533"
+    }
+   ],
+   "summary": "arXiv:2612.45533v1 Announce Type: new Abstract: Language models are commonly fine-tuned to imitate other models. We study two distinct questions about the safety consequences of this practice in two ways: behaviorally, whether imitation produces target-specific convergence in safety behavior, and re",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2026-12-30"
+  },
   {
    "title": "Removing a fraud prevention test from Claude",
    "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
