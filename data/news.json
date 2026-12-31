@@ -1,6 +1,737 @@
 {
- "updated": "2026-12-30T11:33:41.706268+00:00",
+ "updated": "2026-12-31T11:56:05.133117+00:00",
  "items": [
+  {
+   "title": "Cryptographic Algorithm Transitions",
+   "link": "https://csrc.nist.gov/projects/crypto-transitions",
+   "type": "Topluluk",
+   "score": 9.5,
+   "date": "2026-12-30T22:47:32+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://csrc.nist.gov/projects/crypto-transitions"
+    }
+   ],
+   "summary": "Kriptografik algoritma geçişlerini konu alan bir içerik Hacker News üzerinde paylaşıldı. İlgili bağlantı üzerinden finans ve teknoloji dünyasındaki bu geçiş süreci tartışılmaktadır.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Ladybird is now available for Windows",
+   "link": "https://ladybird.org/posts/windows-alpha/",
+   "type": "Topluluk",
+   "score": 9.5,
+   "date": "2026-12-30T16:50:14+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://ladybird.org/posts/windows-alpha/"
+    }
+   ],
+   "summary": "Bağımsız web tarayıcısı Ladybird'ün Windows platformu için alfa sürümünün kullanıma sunulduğu duyuruldu. Gelişme, platform desteğinin genişletilmesi açısından toplulukta ilgi gördü.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "type": "Haber",
+   "score": 9.5,
+   "date": "2026-12-30T14:28:47+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    }
+   ],
+   "summary": "Hacker'ların son çıkan iki Gemini yapay zekâ modelinin kodlarını çalması üzerine FBI tarafından soruşturma başlatıldı. Google'ın olayı aydınlatmak ve çalınan kodun kapsamını belirlemek için yetkililerle çalıştığı bildirildi.",
+   "category": "Şirket ve iş dünyası",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "type": "Topluluk",
+   "score": 8.82,
+   "date": "2026-12-31T09:16:33+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+    }
+   ],
+   "summary": "Sri Lanka'daki bir yapay zekâ eğitim merkezinin, İngiltere'ye yönelik nefret içerikleri üretmesi için yüzlerce kişiyi eğittiği öne sürüldü. Hazırlanan içeriklerin ırkçı ve manipülatif yapay zekâ materyallerinden oluştuğu bildirildi.",
+   "category": "Düzenleme ve etik",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "How LLMs work, an intuitive and visual guide",
+   "link": "https://www.jonathanlhuang.com/llms/",
+   "type": "Topluluk",
+   "score": 8.0,
+   "date": "2026-12-30T16:38:29+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.jonathanlhuang.com/llms/"
+    }
+   ],
+   "summary": "Büyük dil modellerinin (LLM) çalışma mantığını görsel ve sezgisel bir şekilde anlatan yeni bir rehber yayımlandı. Bu çalışma, yapay zekâ modellerinin iç yapısını anlamak isteyenler için hazırlanmış bir kaynaktır.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "link": "https://github.com/xraymemory/shrooms.md",
+   "type": "Topluluk",
+   "score": 8.0,
+   "date": "2026-12-30T16:34:35+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://github.com/xraymemory/shrooms.md"
+    }
+   ],
+   "summary": "Yapay zekâ ajanlarına yönelik 'shrooms.md' isimli bir açık kaynak proje GitHub üzerinden paylaşıldı. Proje, ajan sistemleri için alışılmadık ve deneysel yaklaşımlar sunmaktadır.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Top Tech 2027",
+   "link": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+   "type": "Haber",
+   "score": 8.0,
+   "date": "2026-12-30T13:51:35+00:00",
+   "sources": [
+    {
+     "name": "IEEE Spectrum",
+     "link": "https://spectrum.ieee.org/special-reports/top-tech-2027/"
+    }
+   ],
+   "summary": "2027 yılı teknoloji öngörülerinde yapay zekâ patlamasının sürdürülmesi ve suistimallere karşı düzenlemelerin öne çıkacağı belirtiliyor. Ayrıca Çin merkezli bellek çipi sektörü ve tekerlekli insansı robotların piyasada yaygınlaşması bekleniyor.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+   "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+   "type": "Topluluk",
+   "score": 7.85,
+   "date": "2026-12-31T06:05:35+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://symbolic.software/blog/2026-12-30-whatsapp/"
+    }
+   ],
+   "summary": "WhatsApp'ın metaveri toplama uygulamalarının uçtan uca şifrelemeyi zayıflattığını öne süren bir teknik analiz yayımlandı. Analizde, metaverilerin kullanıcı gizliliği üzerindeki etkilerine dikkat çekilmektedir.",
+   "category": "Düzenleme ve etik",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Down the USB-C rabbit hole",
+   "link": "https://chuck.is/usb-c/",
+   "type": "Topluluk",
+   "score": 7.25,
+   "date": "2026-12-30T17:21:28+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://chuck.is/usb-c/"
+    }
+   ],
+   "summary": "USB-C teknolojisinin teknik detaylarını ve karmaşıklıklarını derinlemesine inceleyen bir makale yayımlandı. Yazı, standardın getirdiği teknik zorlukları ve özellikleri ele almaktadır.",
+   "category": "Donanım",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "RSS is the modern web at a more sensible pace",
+   "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "type": "Topluluk",
+   "score": 7.15,
+   "date": "2026-12-30T20:12:23+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
+    }
+   ],
+   "summary": "Modern web ortamında RSS protokolünün daha makul bir tempo sunduğunu savunan bir yazı yayımlandı. Makalede, RSS'in sosyal medya ağları ve platformlarına kıyasla işlevselliği tartışılıyor.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Vegetables are now half as nutritious than 60 years ago?",
+   "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+   "type": "Topluluk",
+   "score": 7.0,
+   "date": "2026-12-30T16:38:42+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+    }
+   ],
+   "summary": "Yayımlanan bir makale, sebzelerin 60 yıl öncesine göre yarı yarıya daha az besleyici olup olmadığı konusunu ele alıyor. Toprak kalitesindeki düşüşün havuç gibi ürünlerin besin değerine etkileri inceleniyor.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Alibaba, aynı görsel üzerinde 100'den fazla düzenleme yapabilen yapay zeka modeli Qwen-Image-3.5'ı tanıttı",
+   "link": "https://webrazzi.com/2026/12/31/alibaba-ayni-gorsel-uzerinde-100den-fazla-duzenleme-yapabilen-yapay-zeka-modeli-qwen-image-35i-tanitti/",
+   "type": "Haber",
+   "score": 7.0,
+   "date": "2026-12-31T10:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/31/alibaba-ayni-gorsel-uzerinde-100den-fazla-duzenleme-yapabilen-yapay-zeka-modeli-qwen-image-35i-tanitti/"
+    }
+   ],
+   "summary": "Alibaba, görsel üretme ve düzenleme odaklı yeni yapay zekâ modeli Qwen-Image-3.5'ı duyurdu. Model, aynı görsel üzerinde art arda 100'den fazla düzenleme yapabilme yeteneğiyle öne çıkıyor.",
+   "category": "Yeni modeller",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "SpaceX'in Grok'u eğitmek için gizlice Claude'u kullandığı ortaya çıktı",
+   "link": "https://webrazzi.com/2026/12/31/spacexin-groku-egitmek-icin-gizlice-claudeu-kullandigi-ortaya-cikti/",
+   "type": "Haber",
+   "score": 7.0,
+   "date": "2026-12-31T09:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/31/spacexin-groku-egitmek-icin-gizlice-claudeu-kullandigi-ortaya-cikti/"
+    }
+   ],
+   "summary": "SpaceX'in Grok yapay zekâ modelini eğitmek için bir yıldan uzun süredir Anthropic'in Claude modellerini gizlice kullandığı iddia edildi. Gelişme, The New York Times'ın haberinde ortaya kondu.",
+   "category": "Şirket ve iş dünyası",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Anthropic de Google gibi siber saldırıların hedefi oldu",
+   "link": "https://webrazzi.com/2026/12/31/anthropic-de-google-gibi-siber-saldirilarin-hedefi-oldu/",
+   "type": "Haber",
+   "score": 7.0,
+   "date": "2026-12-31T08:30:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/31/anthropic-de-google-gibi-siber-saldirilarin-hedefi-oldu/"
+    }
+   ],
+   "summary": "Google'ın Gemini kodlarının çalınmasının ardından Anthropic'in de benzer siber saldırı girişimleriyle karşılaştığı ortaya çıktı. Reuters kaynaklı habere göre şirket sistemlerine yönelik saldırılar gerçekleşti.",
+   "category": "Şirket ve iş dünyası",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Oracle, OpenAI'ın yapay zeka çipleri için 15,7 milyar dolara kadar borçlanacak",
+   "link": "https://webrazzi.com/2026/12/30/oracle-openaiin-yapay-zeka-cipleri-icin-157-milyar-dolara-kadar-borclanacak/",
+   "type": "Haber",
+   "score": 7.0,
+   "date": "2026-12-30T13:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/30/oracle-openaiin-yapay-zeka-cipleri-icin-157-milyar-dolara-kadar-borclanacak/"
+    }
+   ],
+   "summary": "Oracle'ın, OpenAI'a ait Jalapeño kod adlı yapay zekâ çiplerini satın almak için Broadcom'dan 15,7 milyar dolara kadar borçlanacağı bildirilmiştir. Bu anlaşma, OpenAI açısından bu türdeki ilk finansman modeli niteliğini taşımaktadır.",
+   "category": "Donanım",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Claude Sift Beacon Evidence",
+   "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "type": "Topluluk",
+   "score": 6.95,
+   "date": "2026-12-31T08:50:46+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    }
+   ],
+   "summary": "Claude modeliyle bağlantılı olarak hazırlanan 'Sift Beacon' kanıtlarını içeren bir GitHub deposu paylaşıldı. İçerik, modele ilişkin teknik bulguları ve incelemeleri barındırmaktadır.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "type": "Haber",
+   "score": 6.5,
+   "date": "2026-12-30T16:07:27+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+    }
+   ],
+   "summary": "Claude'un Google Docs benzeri yeni ofis araçları sunması, iş ortamında belgelerin yapay zekâ sohbet robotu yanında düzenlenmesini kolaylaştırıyor. Makalede bu aracın ofis deneyimi ve işyeri kalitesi üzerindeki etkileri tartışılıyor.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+   "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+   "type": "Topluluk",
+   "score": 5.9,
+   "date": "2026-12-30T22:09:49+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
+    }
+   ],
+   "summary": "Beeping Busy Beaver rekorlarına ilişkin yeni bir matematiksel ve teorik hesaplama yayımlandı. Yazıda BBB(3, 3) fonksiyonunun sınırlarına ilişkin teknik çıkarımlar paylaşılmaktadır.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Pudu, 2 milyar doları aşan değerleme üzerinden 150 milyon dolar yatırım aldı",
+   "link": "https://webrazzi.com/2026/12/31/pudu-2-milyar-dolari-asan-degerleme-uzerinden-150-milyon-dolar-yatirim-aldi/",
+   "type": "Haber",
+   "score": 5.5,
+   "date": "2026-12-31T07:00:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/31/pudu-2-milyar-dolari-asan-degerleme-uzerinden-150-milyon-dolar-yatirim-aldi/"
+    }
+   ],
+   "summary": "Servis robotu üreticisi Pudu, 150 milyon dolar tutarında yeni bir yatırım almıştır. Katılımcıları açıklanmayan bu yatırım turunun ardından Çin merkezli şirketin değerlemesi 2 milyar doların üzerine çıkmıştır.",
+   "category": "Şirket ve iş dünyası",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü",
+   "link": "https://webrazzi.com/2026/12/30/microsoft-ai-ceosu-mustafa-suleymanin-2027-yilina-iliskin-15-yapay-zeka-ongorusu/",
+   "type": "Haber",
+   "score": 5.5,
+   "date": "2026-12-30T14:20:00+00:00",
+   "sources": [
+    {
+     "name": "Webrazzi",
+     "link": "https://webrazzi.com/2026/12/30/microsoft-ai-ceosu-mustafa-suleymanin-2027-yilina-iliskin-15-yapay-zeka-ongorusu/"
+    }
+   ],
+   "summary": "Microsoft AI CEO'su Mustafa Süleyman, yayımladığı bir makalede yapay zekâ teknolojilerinin geleceğine dair 15 öngörüsünü paylaşmıştır. Süleyman, değerlendirmelerinde 2027 yılının sonuna kadar yapay zekâ sistemlerinde yaşanacak gelişmelere odaklanmıştır.",
+   "category": "Şirket ve iş dünyası",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+   "link": "https://arxiv.org/abs/2612.47488",
+   "type": "Akademik makale",
+   "score": 5.5,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.47488"
+    }
+   ],
+   "summary": "Açık ağırlıklı dil modellerinde güvenlik eğitimlerinin ve ret mekanizmalarının gizlice kaldırılmasını tespit etmek amacıyla Unveil yöntemi geliştirilmiştir. Çalışma, ağırlık parametreleri değiştirilerek gizlenen güvenlik kaldırma müdahalelerinin saptanmasını sağlamaktadır.",
+   "category": "Düzenleme ve etik",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+   "link": "https://arxiv.org/abs/2612.47304",
+   "type": "Akademik makale",
+   "score": 5.5,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.47304"
+    }
+   ],
+   "summary": "Çoklu ajan sistemlerinde iş birliğini destekleyen kalıcı hafıza yapılarının yeni güvenlik açıkları doğurduğu ortaya konmuştur. Bu zafiyeti göstermek amacıyla çok sekmeli bellek yayılımı sağlayan MemProp adlı saldırı yöntemi geliştirilmiştir.",
+   "category": "Düzenleme ve etik",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "type": "Haber",
+   "score": 5.0,
+   "date": "2026-12-30T15:27:00+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    }
+   ],
+   "summary": "Google Docs üzerinde kullanıcıların karşısına çıkan 'Gemini ile yaz' açılır pencerelerinin nasıl kapatılacağına dair bir rehber hazırlandı. Kullanıcıların istenmeyen yapay zekâ pencerelerini engelleme adımları anlatılıyor.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Computer, Please",
+   "link": "https://computerplease.dev/",
+   "type": "Topluluk",
+   "score": 4.71,
+   "date": "2026-12-31T01:19:32+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://computerplease.dev/"
+    }
+   ],
+   "summary": "'Computer, Please' başlıklı yeni bir geliştirici projesi yayımlandı. Proje, kullanıcıların bilgisayarla etkileşimine yönelik yeni bir araç sunmaktadır.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Why I love Julia",
+   "link": "https://blog.ofdisorder.de/blogs/006.html",
+   "type": "Topluluk",
+   "score": 4.48,
+   "date": "2026-12-30T09:22:20+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://blog.ofdisorder.de/blogs/006.html"
+    }
+   ],
+   "summary": "Julia programlama dilinin avantajlarını ve geliştirici açısından çekici yönlerini anlatan kişisel bir blog yazısı yayımlandı. Yazar, bu dili tercih etme nedenlerini aktarmaktadır.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "link": "https://arxiv.org/abs/2612.47202",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.47202"
+    }
+   ],
+   "summary": "Araştırmacılar, yoğun madde fiziği ve malzeme biliminde ilk ilkelerden özellik tahmini yapabilen otonom yapay zekâ ajanlarının yeteneklerini değerlendirmektedir. Çalışmada, ajanların simülasyon sınırlarını test etmek amacıyla özel bir karşılaştırma ölçütü sunulmaktadır.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+   "link": "https://arxiv.org/abs/2612.47207",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.47207"
+    }
+   ],
+   "summary": "Çalışmada büyük dil modellerinin klinik bilgileri vakaya özgü değerlendirme ve tedavi önerilerine dönüştürme performansı incelenmiştir. Araştırmacılar bu amaçla 165 soruluk AMLbench karşılaştırma ölçütünü ve klinik kararları ayrıştıran Guideline2Action aracını geliştirmiştir.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Machine Studying",
+   "link": "https://arxiv.org/abs/2612.47254",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.47254"
+    }
+   ],
+   "summary": "Yapay zekâ ajanlarının yalnızca ham bir derlem kullanarak yeni bir alanda çalışmaya hazırlanmasını ve açık kitap testine girmesini içeren 'Machine Studying' problemi tanıtılmıştır. Ajanların hesaplama verimliliği ve uzmanlığını ölçmek amacıyla StudyBench adlı açık kitap değerlendirme ortamı kurulmuştur.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "link": "https://arxiv.org/abs/2612.47265",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.47265"
+    }
+   ],
+   "summary": "Yinelemeli kendini geliştirme (RSI) süreçlerindeki keşif parçalanması ve geribildirim ayrımı gibi yapısal sınırlamalar incelenmiştir. Bu sorunları aşmak amacıyla dallanmış kendini geliştirmeyi güçlendiren Looped-RSI yaklaşımı önerilmiştir.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "link": "https://arxiv.org/abs/2612.47277",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.47277"
+    }
+   ],
+   "summary": "Büyük dil modeli tabanlı ajanların ontoloji mühendisliği görevlerini yürütmesini sağlayan açık kaynaklı Semantic-Agent çerçevesi sunulmuştur. Çerçeve, paylaşılan kalıcı bir çalışma alanında 64 araç, komut satırı arayüzü, önceden tanımlanmış iş akışları ve altı ajan içermektedir.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+   "link": "https://arxiv.org/abs/2612.47348",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.47348"
+    }
+   ],
+   "summary": "Çalışmada, dil modellerinin ön bilgileri ile sayısal verileri birleştiren hibrit nedensel keşif süreçleri ele alınmıştır. Her iki bilgi kaynağının nedensel grafik çıkarımına katkısını ölçmek amacıyla CausalMix adlı simülasyon ve değerlendirme sistemi geliştirilmiştir.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+   "link": "https://arxiv.org/abs/2612.47351",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.47351"
+    }
+   ],
+   "summary": "Kuantum programlarındaki hataların onarımı için tanı odaklı ve kuantum farkındalığına sahip QuRepair çerçevesi tanıtılmıştır. Sistemde statik analiz ve kurallarla üretilen tanılar, bir tamir dil modeli tarafından programı yinelemeli olarak düzeltmek için kullanılmaktadır.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Attention Residuals Work Better with Whole Transformer Blocks",
+   "link": "https://arxiv.org/abs/2612.47402",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.47402"
+    }
+   ],
+   "summary": "Çalışmada, Transformer katmanlarında dikkat artıklarının (Attention Residuals) bellek ve hesaplama tasarrufu sağlayan gruplama varyantları incelenmiştir. Çıktıların Transformer blok sınırlarına sadık kalınarak gruplanmasının hem model kalitesini hem de verimliliği artırdığı gösterilmiştir.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
+   "link": "https://arxiv.org/abs/2612.47216",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.47216"
+    }
+   ],
+   "summary": "Ekokardiyografide ejeksiyon fraksiyonunu belirsizlik payıyla birlikte tahmin etmek amacıyla EchoVerse adlı video Transformer modeli geliştirilmiştir. Model, kalp boyutundaki olası hacimsel hataları gizlemeden hacim-zaman analogları üzerinden olasılıksal değerlendirme sunmaktadır.",
+   "category": "Yeni modeller",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
+   "link": "https://arxiv.org/abs/2612.47239",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.47239"
+    }
+   ],
+   "summary": "Eksenel ezilme altındaki geçici dinamik yapısal tepkileri modellemek amacıyla CrashBoxSim simülasyon modeli ve açık veri seti sunulmuştur. Çalışma, alüminyum boruların ezilme davranışlarını hızlı simüle ederek yapay zekâ vekil modellerinin geliştirilmesine katkı sağlamaktadır.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
+   "link": "https://arxiv.org/abs/2612.47284",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.47284"
+    }
+   ],
+   "summary": "Büyük dil modellerinin pekiştirmeli öğrenme süreçlerindeki örneklem verimsizliğini azaltmak için Pedagogical RL yöntemi geliştirilmiştir. Bu yöntem, ayrıcalıklı bilgileri yalnızca çıktıları değerlendirmek için değil, öğrenmeye değer yörüngeleri aktif biçimde örneklemek amacıyla kullanmaktadır.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "SUTRA: Sound Upstream Trajectories Reinforce Accuracy",
+   "link": "https://arxiv.org/abs/2612.47325",
+   "type": "Akademik makale",
+   "score": 4.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.47325"
+    }
+   ],
+   "summary": "Doğrulanabilir ödüllü pekiştirmeli öğrenmenin matematiksel akıl yürütmeyi geliştirme mekanizmaları araştırılmıştır. Sonuçlar, yaklaşık cevapların ödüllendirilmesinin tam doğruluk kazanımlarını koruduğunu ve hataların belirli yörünge adımlarında yoğunlaştığını göstermektedir.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "link": "https://arxiv.org/abs/2612.47203",
+   "type": "Akademik makale",
+   "score": 2.5,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.47203"
+    }
+   ],
+   "summary": "Çalışma, anlamsal asgarilik gereksiniminin karar sistemlerinin olasılıksal gösterimini nasıl kısıtladığını araştırmaktadır. Karar verme ilkeleri ile bilgi teorisini birleştiren araştırmacılar, klasik bir temsilin taşıması gereken bilgi maliyetini belirleyen iki fonksiyon türetmiştir.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Rotary Transformers Recognize No New Regular Languages",
+   "link": "https://arxiv.org/abs/2612.47198",
+   "type": "Akademik makale",
+   "score": 2.5,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.47198"
+    }
+   ],
+   "summary": "Araştırmacılar, döner konum yerleştirmelerinin (rotary position embeddings) sabit duyarlıklı nedensel Transformer modellerinin tanıyabileceği düzenli dil sınıfını genişletmediğini kanıtlamıştır. Bu sonucun standart frekans çizelgeleri ve farklı dikkat toplama yöntemleri altında da geçerliliğini koruduğu gösterilmiştir.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Lost in Discretization: Which Conservation Laws Survive Gradient Steps?",
+   "link": "https://arxiv.org/abs/2612.47272",
+   "type": "Akademik makale",
+   "score": 2.5,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.47272"
+    }
+   ],
+   "summary": "Derin doğrusal ağlardaki gradyan akışının katmanlar arası korunum yasalarını nasıl sürdürdüğü teorik olarak incelenmiştir. Araştırmacılar, hangi katman genişliklerinin ve mimari yapıların gradyan adımları boyunca korunan yasalar sağlayabileceğini belirlemiştir.",
+   "category": "Araştırma",
+   "ai": true,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Sketched Influence Is Damped Influence Plus Sketch Noise: What Averaging Projections Can and Cannot Fix",
+   "link": "https://arxiv.org/abs/2612.47336",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.47336"
+    }
+   ],
+   "summary": "arXiv:2612.47336v1 Announce Type: new Abstract: Training-data attribution methods such as TRAK, LoGra and TrackStar compress per-example gradients by random projection before inverting a curvature matrix. We split the projection's effect on influence scores into a damping shift and sketch noise and ",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+   "link": "https://arxiv.org/abs/2612.47345",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.47345"
+    }
+   ],
+   "summary": "arXiv:2612.47345v1 Announce Type: new Abstract: We ask how often reported gains in reinforcement learning (RL) post-training of large language models (LLMs) come with evidence from independent training runs, and how they compare with seed noise, the variability between such runs. We drew 300 papers ",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-31"
+  },
+  {
+   "title": "SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification",
+   "link": "https://arxiv.org/abs/2612.47360",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2026-12-31T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.47360"
+    }
+   ],
+   "summary": "arXiv:2612.47360v1 Announce Type: new Abstract: Formal verification frameworks for mechanics, physical design, and quantum computation certify analytical laws inside theorem provers while evaluating artifacts in numerical simulators. Across late-2026 systems such as MIT FormalGen, fracture_lean, and",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2026-12-31"
+  },
   {
    "title": "Ask HN: Best short but information dense books?",
    "link": "https://news.ycombinator.com/item?id=51109767",
