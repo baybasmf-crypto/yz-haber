@@ -1,6 +1,618 @@
 {
- "updated": "2026-12-31T11:56:05.133117+00:00",
+ "updated": "2027-01-01T12:11:21.097463+00:00",
  "items": [
+  {
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "link": "https://news.ycombinator.com/item?id=51139671",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-31T22:33:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51139671"
+    }
+   ],
+   "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md /",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Grok 5",
+   "link": "https://spacexsi.com/news/grok-5",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-31T20:43:39+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://spacexsi.com/news/grok-5"
+    }
+   ],
+   "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1040 # Comments: 723",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+   "link": "https://thelastshelf.org/",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-31T19:19:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://thelastshelf.org/"
+    }
+   ],
+   "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 636 # Comments: 128",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "link": "https://river.ai/river-1-base",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2026-12-31T18:35:42+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://river.ai/river-1-base"
+    }
+   ],
+   "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 894 # Comments: 223",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "link": "https://github.com/openai/codex/issues/71902",
+   "type": "Topluluk",
+   "score": 4.35,
+   "date": "2027-01-01T07:21:10+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://github.com/openai/codex/issues/71902"
+    }
+   ],
+   "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 469 # Comments: 117",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Ask HN: Good alternatives to Claude?",
+   "link": "https://news.ycombinator.com/item?id=51139409",
+   "type": "Topluluk",
+   "score": 3.99,
+   "date": "2026-12-31T22:05:00+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51139409"
+    }
+   ],
+   "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, wi",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+   "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+   "type": "Topluluk",
+   "score": 3.15,
+   "date": "2027-01-01T05:54:22+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+    }
+   ],
+   "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 230 # Comments: 68",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Open Problems in History",
+   "link": "https://historyproblems.com/about",
+   "type": "Topluluk",
+   "score": 2.9,
+   "date": "2026-12-31T22:28:34+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://historyproblems.com/about"
+    }
+   ],
+   "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 180 # Comments: 51",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Home Assistant, beyond the light switch",
+   "link": "https://dr-knz.net/ha/",
+   "type": "Topluluk",
+   "score": 2.9,
+   "date": "2026-12-31T14:51:14+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://dr-knz.net/ha/"
+    }
+   ],
+   "summary": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 180 # Comments: 97",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Optimus Gen 3 plays soccer [video]",
+   "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+   "type": "Topluluk",
+   "score": 2.83,
+   "date": "2026-12-31T19:00:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+    }
+   ],
+   "summary": "https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 166 # Comments: 187",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Bliss lies on the other side of boredom",
+   "link": "https://www.henrikkarlsson.xyz/p/boredom",
+   "type": "Topluluk",
+   "score": 2.79,
+   "date": "2026-12-31T18:36:08+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.henrikkarlsson.xyz/p/boredom"
+    }
+   ],
+   "summary": "Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 157 # Comments: 24",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "2026’s biggest power play",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-31T22:50:12+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    }
+   ],
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans ",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2027-01-01T12:00:59+00:00",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+    }
+   ],
+   "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "AI is coming up with math that even experts find strange",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-31T19:27:58+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    }
+   ],
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-31T18:30:00+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    }
+   ],
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Here’s to a Year of Innovating Interestingly",
+   "link": "https://spectrum.ieee.org/weird-times-in-tech",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2026-12-31T14:00:03+00:00",
+   "sources": [
+    {
+     "name": "IEEE Spectrum",
+     "link": "https://spectrum.ieee.org/weird-times-in-tech"
+    }
+   ],
+   "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-watch whatever. At l",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+   "link": "https://arxiv.org/abs/2612.49216",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49216"
+    }
+   ],
+   "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabular",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+   "link": "https://arxiv.org/abs/2612.49247",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49247"
+    }
+   ],
+   "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the ",
+   "category": "Düzenleme ve etik",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "link": "https://arxiv.org/abs/2612.49257",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49257"
+    }
+   ],
+   "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We de",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+   "link": "https://arxiv.org/abs/2612.49295",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49295"
+    }
+   ],
+   "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four re",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "On the reliability of introspective self-reports in language models",
+   "link": "https://arxiv.org/abs/2612.49305",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49305"
+    }
+   ],
+   "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive acti",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+   "link": "https://arxiv.org/abs/2612.49306",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49306"
+    }
+   ],
+   "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be esta",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+   "link": "https://arxiv.org/abs/2612.49312",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49312"
+    }
+   ],
+   "summary": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conferen",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+   "link": "https://arxiv.org/abs/2612.49335",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49335"
+    }
+   ],
+   "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplex",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+   "link": "https://arxiv.org/abs/2612.49351",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49351"
+    }
+   ],
+   "summary": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classe",
+   "category": "Şirket ve iş dünyası",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+   "link": "https://arxiv.org/abs/2612.49353",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49353"
+    }
+   ],
+   "summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to di",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
+   "link": "https://arxiv.org/abs/2612.49175",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49175"
+    }
+   ],
+   "summary": "arXiv:2612.49175v1 Announce Type: new Abstract: Reward-based fine-tuning is central to aligning flow models and few-step models, improving their performance on downstream tasks. Practical use requires support for rollouts with classifier-free guidance (CFG), off-policy rollouts, and few-step models.",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "The Value of Feedback in Measuring Model Regressions",
+   "link": "https://arxiv.org/abs/2612.49212",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49212"
+    }
+   ],
+   "summary": "arXiv:2612.49212v1 Announce Type: new Abstract: A model can improve overall while becoming less reliable on some questions. We ask how many calls suffice to estimate the average drop in success probability, counting gains as zero. Let $\\rho$ bound the frequency of an old success paired with a new fa",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+   "link": "https://arxiv.org/abs/2612.49238",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49238"
+    }
+   ],
+   "summary": "arXiv:2612.49238v1 Announce Type: new Abstract: Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+   "link": "https://arxiv.org/abs/2612.49254",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49254"
+    }
+   ],
+   "summary": "arXiv:2612.49254v1 Announce Type: new Abstract: Non-Technical Losses (NTLs), such as electricity theft or metering irregularities, remain a persistent challenge for power distribution systems, leading to substantial financial losses and operational inefficiencies. In this study, we extend previous w",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
+   "link": "https://arxiv.org/abs/2612.49263",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49263"
+    }
+   ],
+   "summary": "arXiv:2612.49263v1 Announce Type: new Abstract: How often can fuzzy machine learning change an affect prediction when wearable sensors fail? We analyzed 1,060 windows from 15 WESAD participants using electrocardiography, electrodermal activity, respiration and electromyography. A conditional gate co",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Scaling Predictive Coding to Large Language Models",
+   "link": "https://arxiv.org/abs/2612.49276",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49276"
+    }
+   ],
+   "summary": "arXiv:2612.49276v1 Announce Type: new Abstract: Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a minimum of an energy, using only local computations. In deep models, however, this relaxation does not c",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision",
+   "link": "https://arxiv.org/abs/2612.49322",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49322"
+    }
+   ],
+   "summary": "arXiv:2612.49322v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used as judges, but relying on a strong model for every judgment is computationally expensive. Selective review reduces this cost by escalating only some judgments from an inexpensive initial model. A centr",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
+   "link": "https://arxiv.org/abs/2612.49334",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49334"
+    }
+   ],
+   "summary": "arXiv:2612.49334v1 Announce Type: new Abstract: Reinforcement learning (RL) teaches a model a job only as well as its reward describes that job. We argue that deployed LLM applications are a natural starting point for building such rewards, and study the idea on one task: filling a construction equi",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
+   "link": "https://arxiv.org/abs/2612.49340",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49340"
+    }
+   ],
+   "summary": "arXiv:2612.49340v1 Announce Type: new Abstract: Graph-based spatio-temporal forecasters route information through a learned adjacency at every encoder layer, with graph operators as the substrate and temporal operators interleaved at every depth. We argue this convention is structurally fragile when",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
+  {
+   "title": "Revisiting Universal Online Convex Optimization",
+   "link": "https://arxiv.org/abs/2612.49342",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-01T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49342"
+    }
+   ],
+   "summary": "arXiv:2612.49342v1 Announce Type: new Abstract: Universal online convex optimization aims to attain the optimal regret bounds for multiple types of convex functions simultaneously without knowing the function type. In the literature, nearly all universal algorithms follow a two-layer online ensemble",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-01"
+  },
   {
    "title": "Cryptographic Algorithm Transitions",
    "link": "https://csrc.nist.gov/projects/crypto-transitions",
