@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:11:21.097463+00:00",
+ "updated": "2027-01-02T11:05:40.746174+00:00",
  "sources": [
   {
    "name": "OpenAI",
@@ -34,22 +34,22 @@
   {
    "name": "The Verge",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "name": "Ars Technica",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "TechCrunch",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "name": "IEEE Spectrum",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Webrazzi",
@@ -69,7 +69,7 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "count": 11
+   "count": 17
   }
  ]
 }

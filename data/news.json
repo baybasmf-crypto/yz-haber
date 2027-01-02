@@ -1,6 +1,686 @@
 {
- "updated": "2027-01-01T12:11:21.097463+00:00",
+ "updated": "2027-01-02T11:05:40.746174+00:00",
  "items": [
+  {
+   "title": "TRELLIS.3",
+   "link": "https://microsoft.github.io/TRELLIS.3/",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2027-01-01T17:06:58+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://microsoft.github.io/TRELLIS.3/"
+    }
+   ],
+   "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 805 # Comments: 253",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "What if the bottleneck is software demand, not supply?",
+   "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "type": "Topluluk",
+   "score": 5,
+   "date": "2027-01-01T15:43:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+    }
+   ],
+   "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 616 # Comments: 534",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "link": "https://news.ycombinator.com/item?id=51147014",
+   "type": "Topluluk",
+   "score": 4.83,
+   "date": "2027-01-01T14:12:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51147014"
+    }
+   ],
+   "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for crit",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Stewart Brand has died",
+   "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "type": "Topluluk",
+   "score": 4.73,
+   "date": "2027-01-02T02:42:33+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+    }
+   ],
+   "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht... Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 547 # Comments: 96",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "link": "https://news.ycombinator.com/item?id=51150413",
+   "type": "Topluluk",
+   "score": 3.99,
+   "date": "2027-01-01T18:48:35+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51150413"
+    }
+   ],
+   "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive lands",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "The frustrations of Show HN in the AI age",
+   "link": "https://timjansen.id/p/feed/post/21",
+   "type": "Topluluk",
+   "score": 3.98,
+   "date": "2027-01-01T15:42:20+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://timjansen.id/p/feed/post/21"
+    }
+   ],
+   "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 396 # Comments: 232",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "type": "Topluluk",
+   "score": 3.76,
+   "date": "2027-01-01T08:13:18+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+    }
+   ],
+   "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 353 # Comments: 119",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "link": "https://www.petervijeh.com/projects/iran-strike",
+   "type": "Topluluk",
+   "score": 3.58,
+   "date": "2027-01-02T01:59:26+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.petervijeh.com/projects/iran-strike"
+    }
+   ],
+   "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 315 # Comments: 172",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "type": "Topluluk",
+   "score": 3.55,
+   "date": "2027-01-01T16:38:30+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    }
+   ],
+   "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 310 # Comments: 111",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "type": "Topluluk",
+   "score": 3.38,
+   "date": "2027-01-02T01:14:47+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    }
+   ],
+   "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 276 # Comments: 135",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Blood language: More sweat and tears than proper benchmarking",
+   "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+   "type": "Topluluk",
+   "score": 3.26,
+   "date": "2027-01-02T05:49:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
+    }
+   ],
+   "summary": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 Comments URL: https://news.ycombinator.com/item?id=51156787 Points: 253 # Comments: 108",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "link": "https://ooopsie.dev/",
+   "type": "Topluluk",
+   "score": 3.23,
+   "date": "2027-01-01T13:29:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://ooopsie.dev/"
+    }
+   ],
+   "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introduci",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "link": "https://arxiv.org/abs/2612.49265",
+   "type": "Topluluk",
+   "score": 3.2,
+   "date": "2027-01-01T20:54:03+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://arxiv.org/abs/2612.49265"
+    }
+   ],
+   "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 240 # Comments: 44",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "type": "Topluluk",
+   "score": 3.15,
+   "date": "2027-01-01T20:14:16+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
+    }
+   ],
+   "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 230 # Comments: 74",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Ask HN: What hidden gems did you ship in 2026?",
+   "link": "https://news.ycombinator.com/item?id=51144935",
+   "type": "Topluluk",
+   "score": 2.97,
+   "date": "2027-01-01T10:08:26+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51144935"
+    }
+   ],
+   "summary": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped. That's unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 1",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "StarCraft Ghost Full Game Restored (Mostly)",
+   "link": "https://ghost.hack.build",
+   "type": "Topluluk",
+   "score": 2.92,
+   "date": "2027-01-02T04:13:42+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://ghost.hack.build"
+    }
+   ],
+   "summary": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 185 # Comments: 60",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+   "link": "https://spacexsi.com/legal/terms-of-service",
+   "type": "Topluluk",
+   "score": 2.76,
+   "date": "2027-01-01T21:44:14+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "link": "https://spacexsi.com/legal/terms-of-service"
+    }
+   ],
+   "summary": "Article URL: https://spacexsi.com/legal/terms-of-service Comments URL: https://news.ycombinator.com/item?id=51152617 Points: 152 # Comments: 26",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2027-01-01T21:55:18+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    }
+   ],
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2027-01-01T16:56:47+00:00",
+   "sources": [
+    {
+     "name": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    }
+   ],
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and B",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "type": "Haber",
+   "score": 2.0,
+   "date": "2027-01-01T18:00:00+00:00",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    }
+   ],
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+   "link": "https://arxiv.org/abs/2612.49363",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49363"
+    }
+   ],
+   "summary": "arXiv:2612.49363v1 Announce Type: new Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating sch",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+   "link": "https://arxiv.org/abs/2612.49391",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49391"
+    }
+   ],
+   "summary": "arXiv:2612.49391v1 Announce Type: new Abstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-cl",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+   "link": "https://arxiv.org/abs/2612.49404",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49404"
+    }
+   ],
+   "summary": "arXiv:2612.49404v1 Announce Type: new Abstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time u",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+   "link": "https://arxiv.org/abs/2612.49412",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49412"
+    }
+   ],
+   "summary": "arXiv:2612.49412v1 Announce Type: new Abstract: Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings ar",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+   "link": "https://arxiv.org/abs/2612.49421",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49421"
+    }
+   ],
+   "summary": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must ",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+   "link": "https://arxiv.org/abs/2612.49431",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49431"
+    }
+   ],
+   "summary": "arXiv:2612.49431v1 Announce Type: new Abstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, ",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+   "link": "https://arxiv.org/abs/2612.49496",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49496"
+    }
+   ],
+   "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never in",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+   "link": "https://arxiv.org/abs/2612.49532",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49532"
+    }
+   ],
+   "summary": "arXiv:2612.49532v1 Announce Type: new Abstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, ",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+   "link": "https://arxiv.org/abs/2612.49620",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49620"
+    }
+   ],
+   "summary": "arXiv:2612.49620v1 Announce Type: new Abstract: Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs already stored for the layer's short convolution. Learned measurements correct t",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+   "link": "https://arxiv.org/abs/2612.49633",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "link": "https://arxiv.org/abs/2612.49633"
+    }
+   ],
+   "summary": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchi",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Generalized Edit Flows Beyond Single-Token Edits",
+   "link": "https://arxiv.org/abs/2612.49356",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49356"
+    }
+   ],
+   "summary": "arXiv:2612.49356v1 Announce Type: new Abstract: Masked diffusion and Edit Flows operate on token sequences with single-token edits. Yet many natural units of generation, from matched parentheses to the children of a tree node, span multiple tokens. Splitting these units into separate edits complicat",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
+   "link": "https://arxiv.org/abs/2612.49359",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49359"
+    }
+   ],
+   "summary": "arXiv:2612.49359v1 Announce Type: new Abstract: When reinforcement learning (RL) raises a language model's math accuracy, has the model learned to solve new problems, or does it only solve familiar ones more often? The answer decides what RL can be trusted to add. We separate the two by sampling up ",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "GNNs: Interpolation at depth",
+   "link": "https://arxiv.org/abs/2612.49365",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49365"
+    }
+   ],
+   "summary": "arXiv:2612.49365v1 Announce Type: new Abstract: A surprising discovery of deep learning is that models can generalize better when they are overparameterized beyond the interpolation threshold, where they perfectly fit their training data. Deep graph neural networks (GNNs), by contrast, often fail to",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Where Semantic Cache Verifiers Break: Minimal Pairs, Uncertainty, and Calibration Drift",
+   "link": "https://arxiv.org/abs/2612.49380",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49380"
+    }
+   ],
+   "summary": "arXiv:2612.49380v1 Announce Type: new Abstract: Semantic caches verify borderline hits with a small cross-encoder and a calibrated threshold. We stress-test this on three benchmark streams and a real support stream. (1) On 306 LLM-generated minimal pairs, an off-the-shelf verifier accepts 84.0% unde",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Weisfeiler-Leman for embedded graphs: Topological message passing on surfaces",
+   "link": "https://arxiv.org/abs/2612.49433",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49433"
+    }
+   ],
+   "summary": "arXiv:2612.49433v1 Announce Type: new Abstract: We study message passing algorithms for graphs embedded on surfaces. While existing topological deep learning methods view graphs as topological spaces, we make use of the topology of their embeddings. In applications such as drug design, our topologic",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Beyond Training Depth in Small Looped Transformers: When Gating Helps and When Solutions Drift",
+   "link": "https://arxiv.org/abs/2612.49438",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49438"
+    }
+   ],
+   "summary": "arXiv:2612.49438v1 Announce Type: new Abstract: Weight-tied looped Transformers can solve a constraint problem at an intermediate step and later overwrite that solution. We study this trade-off on Sudoku, spanning-tree mazes, and unique-solution 3-SAT by separating fixed-round accuracy, post-solve r",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "GridPC: Scalable Predictive Coding via Multigrid Credit Assignment",
+   "link": "https://arxiv.org/abs/2612.49440",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49440"
+    }
+   ],
+   "summary": "arXiv:2612.49440v1 Announce Type: new Abstract: Predictive coding (PC) offers a biologically motivated neural network training alternative to gradient backpropagation (BP) through local prediction errors. However, the output loss can only influence one additional layer per PC update, hindering its e",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Supervised Machine Learning Enables Portable, Reference-Free Imputation of Common Structural Variants",
+   "link": "https://arxiv.org/abs/2612.49451",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49451"
+    }
+   ],
+   "summary": "arXiv:2612.49451v1 Announce Type: new Abstract: Structural variants (SVs) are biologically important, yet their imputation from genotyping arrays remains less developed than that of single-nucleotide polymorphisms. Standard imputation tools are hidden Markov models that need the individual-level gen",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Failed Jailbreaks Can Still Break Your LLM",
+   "link": "https://arxiv.org/abs/2612.49454",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49454"
+    }
+   ],
+   "summary": "arXiv:2612.49454v1 Announce Type: new Abstract: Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely une",
+   "category": "Araçlar ve uygulamalar",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
+  {
+   "title": "Token-Depth Aggregation: Reading Task Information from the Intermediate Layers of Frozen Language Models",
+   "link": "https://arxiv.org/abs/2612.49469",
+   "type": "Akademik makale",
+   "score": 1.0,
+   "date": "2027-01-02T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "link": "https://arxiv.org/abs/2612.49469"
+    }
+   ],
+   "summary": "arXiv:2612.49469v1 Announce Type: new Abstract: Aggregation modules combine the token representations of a frozen language model into one text vector, typically from its final layer. However, when a label is built from local information that is composed and aggregated across a text, this information",
+   "category": "Yeni modeller",
+   "ai": false,
+   "collected": "2027-01-02"
+  },
   {
    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
    "link": "https://news.ycombinator.com/item?id=51139671",
